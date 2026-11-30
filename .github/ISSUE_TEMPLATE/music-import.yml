@@ -1,0 +1,48 @@
+name: 添加 / 导入音乐
+description: 从网易云、QQ 音乐、Bilibili、Spotify、Apple Music 或 YouTube 公开链接保存收藏
+title: '[Music] 导入音乐'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        网易云和 QQ 音乐支持歌曲、歌单、专辑与音乐人。Bilibili 支持 BV/av 视频链接、b23.tv 短链，以及 space.bilibili.com 空间链接。
+        Spotify 支持歌曲、专辑与音乐人；需要仓库 Secrets 已配置 `SPOTIFY_CLIENT_ID` 和 `SPOTIFY_CLIENT_SECRET`，未配置时 Spotify 链接会失败。2026 年后新建的 Development Mode App 无法读取公开歌单的曲目列表。
+        Apple Music 支持歌曲、专辑与音乐人，公开 API 不提供歌单曲目列表。YouTube 目前只支持单个视频，可选配置 `YOUTUBE_API_KEY` 获取时长和完整资料；未配置时只保存标题、封面和链接。
+        Bilibili 与 YouTube 视频不会仅因为导入就创建投稿者音乐人。Bilibili 视频只保存链接指定的分 P；未指定时保存第一 P。空间链接可单独导入 UP 主资料；如果该 UP 主已经是音乐人，后续视频会自动关联。空间链接请单独提交，批量模式只支持歌曲或视频。
+        歌单保存为独立快照；重复导入不会覆盖本地曲序。仅仓库拥有者的请求会执行。
+        **Issue 和收藏数据均公开，请勿填写 Cookie、令牌或私人资料。**
+  - type: textarea
+    id: url
+    attributes:
+      label: 平台链接
+      placeholder: https://music.163.com/playlist?id=...
+      description: 单个链接支持四类内容；多个歌曲/视频链接可换行粘贴，按顺序批量处理。任何一条失败，整批不保存。
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      description: 批量导入时可选；填写则自动新建此名称的博客歌单，按链接顺序加入。若填写目标歌单 ID 则加入已有歌单。
+  - type: input
+    id: playlist
+    attributes:
+      label: 目标歌单 ID
+      description: '导入单曲或视频时可选。填已有博客歌单的 ID（不带 playlist: 前缀）；留空只收藏条目。'
+      placeholder: local-playlist-xxxxxxxxxxxx
+  - type: input
+    id: related
+    attributes:
+      label: 关联曲目 ID
+      description: Bilibili 或 YouTube 视频可选。填已有曲目 ID（不带 track:），保留独立视频收藏，不合并或覆盖原曲。
+  - type: input
+    id: tags
+    attributes:
+      label: 标签
+      description: 可选，逗号分隔；添加在本次导入的条目上。
+      placeholder: 夜晚, 散步
+  - type: textarea
+    id: note
+    attributes:
+      label: 我的备注
+      description: 可选，公开展示。

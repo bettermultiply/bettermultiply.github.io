@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-aa0bb0a60c3e730e784f",
+	"name": "你我怎么两清...「甲乙丙丁」",
+	"description": "你我怎么两清 怎么忍心\n怎么做回甲乙丙丁\n\n原唱：李佳薇\n翻唱：咩栗x呜米\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/76684b11671a22bc94025fd1b505eada95d0fde7.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T16:44:41.490Z",
+	"updatedAt": "2026-11-07T16:44:41.490Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV11A346LEFr:40462844739",
+		"url": "https://www.bilibili.com/video/BV11A346LEFr/?p=1",
+		"importedAt": "2026-11-07T16:44:41.490Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV11A346LEFr",
+		"cid": 40462844739,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "你我怎么两清...「甲乙丙丁」",
+		"partTitle": "甲乙丙丁",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 209000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV11A346LEFr/?p=1",
+			"origin": "source"
+		}
+	}
+}

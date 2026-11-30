@@ -1,0 +1,35 @@
+{
+	"id": "netease-album-286333589",
+	"name": "月上伊甸 月のエデン",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/4BUO7vEIt68_hxs9lpyWYA==/109951172144876178.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T13:57:48.565Z",
+	"updatedAt": "2026-10-23T13:57:48.565Z",
+	"source": {
+		"platform": "netease",
+		"id": "286333589",
+		"url": "https://music.163.com/album?id=286333589",
+		"importedAt": "2026-10-23T13:57:48.565Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"releaseDate": "2025-10-09",
+	"trackIds": [
+		"netease-track-2750046184",
+		"netease-track-2750046222",
+		"netease-track-2750042072",
+		"netease-track-2750029413",
+		"netease-track-2750046268",
+		"netease-track-2747240381",
+		"netease-track-2750042137",
+		"netease-track-2750046355",
+		"netease-track-2750047247"
+	],
+	"complete": true
+}

@@ -1,0 +1,41 @@
+{
+	"id": "apple-track-970887c482247b1725fc",
+	"name": "LONELY",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/21/31/5b21317e-a5d3-800e-39b5-b4d4c69af2b1/4547366860191.jpg/1000x1000bb.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-30T16:08:30.389Z",
+	"updatedAt": "2026-11-30T16:14:51.905Z",
+	"source": {
+		"platform": "apple",
+		"id": "6827473836",
+		"url": "https://music.apple.com/jp/album/lonely/6827473825?i=6827473836",
+		"importedAt": "2026-11-30T16:08:30.389Z"
+	},
+	"artistIds": [
+		"apple-artist-79f325f69815147a2e89"
+	],
+	"albumId": "apple-album-14ef4be9c06200eaf553",
+	"durationMs": 203413,
+	"disc": 1,
+	"number": 9,
+	"metadataStatus": "complete",
+	"links": {
+		"spotify": {
+			"url": "https://open.spotify.com/track/6ZrDGPOGF25AqnFjNyR9EF",
+			"origin": "manual"
+		},
+		"apple": {
+			"url": "https://music.apple.com/jp/album/lonely/6827473825?i=6827473836",
+			"origin": "source"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=8IOOsJKUSq4",
+			"origin": "manual"
+		}
+	}
+}

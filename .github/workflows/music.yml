@@ -1,0 +1,52 @@
+name: Update music collection
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'JSON request (leave blank when retrying an Issue)'
+        required: false
+        type: string
+      issue_number:
+        description: 'Issue number to retry (optional)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+# GitHub keeps at most one pending run. Unprocessed Issues remain open for retry.
+concurrency:
+  group: music-collection
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: >-
+      github.actor == github.repository_owner &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[Music]')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.2.4'
+      - run: bun install --no-save
+      - name: Run offline tests
+        run: bun run test:music
+      - name: Read, validate and process the request
+        run: bun scripts/music/github.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}

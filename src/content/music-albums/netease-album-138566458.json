@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-138566458",
+	"name": "卵之用",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/expg_ajOdOM5e5Tv9P2Zuw==/109951166907557661.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T17:03:02.054Z",
+	"updatedAt": "2026-10-23T17:03:02.054Z",
+	"source": {
+		"platform": "netease",
+		"id": "138566458",
+		"url": "https://music.163.com/album?id=138566458",
+		"importedAt": "2026-10-23T17:03:02.054Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"trackIds": [
+		"netease-track-1976065737"
+	],
+	"complete": false
+}

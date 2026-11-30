@@ -1,0 +1,33 @@
+{
+	"id": "netease-track-41659425",
+	"name": "桃花开在半山腰",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/XaPWziYdYe9BDZlCfAk1vg==/16602625579900992.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T14:10:44.674Z",
+	"updatedAt": "2026-10-23T14:10:44.674Z",
+	"source": {
+		"platform": "netease",
+		"id": "41659425",
+		"url": "https://music.163.com/song?id=41659425",
+		"importedAt": "2026-10-23T14:10:44.674Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"albumId": "netease-album-3455386",
+	"durationMs": 182778,
+	"disc": 1,
+	"number": 3,
+	"metadataStatus": "complete",
+	"links": {
+		"netease": {
+			"url": "https://music.163.com/song?id=41659425",
+			"origin": "source"
+		}
+	}
+}

@@ -1,0 +1,61 @@
+{
+	"id": "local-playlist-132d63d8d457",
+	"name": "呜米 × 咩栗",
+	"description": "",
+	"note": "",
+	"tags": [
+		"Bilibili"
+	],
+	"cover": "https://i0.hdslb.com/bfs/archive/c33f662ac9254051a09c252f554e286f59320225.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:30.567Z",
+	"updatedAt": "2026-11-08T06:45:24.272Z",
+	"entries": [
+		{
+			"trackId": "bilibili-track-924c65b6840a904db531",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-2e371f5e1107f5c1cc9c",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-bd53576fe36b5c13c526",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-97c784f1b298e04b22ab",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-ab6724c0e2f9b1211945",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-38b5b3233e52ce1c96be",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-8b78b81e20a7b9bda710",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-cb8beb3c435be15f97a3",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-aa0bb0a60c3e730e784f",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-c39f16e78d6d9fb09431",
+			"note": ""
+		},
+		{
+			"trackId": "bilibili-track-d073b0d57cd4cf1a8fd0",
+			"note": ""
+		}
+	]
+}

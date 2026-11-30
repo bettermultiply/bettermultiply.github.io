@@ -1,0 +1,29 @@
+{
+	"id": "netease-artist-1211055",
+	"name": "江上青山JasonYama",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/JnHK6uF6NxNioqfARkB3QQ==/109951168624364078.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T13:45:18.943Z",
+	"updatedAt": "2026-10-24T08:25:25.165Z",
+	"source": {
+		"platform": "netease",
+		"id": "1211055",
+		"url": "https://music.163.com/artist?id=1211055",
+		"importedAt": "2026-10-23T13:45:18.943Z"
+	},
+	"aliases": [],
+	"accounts": [
+		{
+			"platform": "bilibili",
+			"id": "277307190",
+			"url": "https://space.bilibili.com/277307190",
+			"importedAt": "2026-10-24T08:25:25.165Z",
+			"name": "江上青山JasonYama"
+		}
+	]
+}

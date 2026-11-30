@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-99279499",
+	"name": "I Don't Have A Pen",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/uCOA53KSkRTXNdpTgErtfA==/109951165527273963.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:23.020Z",
+	"updatedAt": "2026-10-23T10:16:23.020Z",
+	"source": {
+		"platform": "netease",
+		"id": "99279499",
+		"url": "https://music.163.com/album?id=99279499",
+		"importedAt": "2026-10-23T10:16:23.020Z"
+	},
+	"artistIds": [
+		"netease-artist-37687245"
+	],
+	"trackIds": [
+		"netease-track-1501460222"
+	],
+	"complete": false
+}

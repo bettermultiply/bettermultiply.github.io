@@ -33,9 +33,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - uses: oven-sh/setup-bun@v1
+      - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: '1.2.4'
 
       - name: Setup Pages
         id: pages
@@ -43,7 +43,7 @@ jobs:
 
       - name: Build with Astro
         run: |
-          bun install && bun run build \
+          bun install --no-save && bun run music:validate && bun run build \
             --site "${{ steps.pages.outputs.origin }}" \
             --base "${{ steps.pages.outputs.base_path }}"
         working-directory: ${{ env.BUILD_PATH }}

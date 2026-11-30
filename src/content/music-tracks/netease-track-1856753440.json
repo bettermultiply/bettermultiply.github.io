@@ -1,0 +1,33 @@
+{
+	"id": "netease-track-1856753440",
+	"name": "Project story",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/SLTcRblV3FprDnB-8FVE8Q==/109951166125976045.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T16:59:15.610Z",
+	"updatedAt": "2026-10-23T16:59:15.610Z",
+	"source": {
+		"platform": "netease",
+		"id": "1856753440",
+		"url": "https://music.163.com/song?id=1856753440",
+		"importedAt": "2026-10-23T16:59:15.610Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"albumId": "netease-album-129599552",
+	"durationMs": 186976,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"netease": {
+			"url": "https://music.163.com/song?id=1856753440",
+			"origin": "source"
+		}
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"id": "netease-album-122542118",
+	"name": "ビアリストックス",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/Fi2s3pzl18IuEwXzJbuBkA==/109951165692550513.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:23.134Z",
+	"updatedAt": "2026-10-23T10:16:23.134Z",
+	"source": {
+		"platform": "netease",
+		"id": "122542118",
+		"url": "https://music.163.com/album?id=122542118",
+		"importedAt": "2026-10-23T10:16:23.134Z"
+	},
+	"artistIds": [
+		"netease-artist-37687245"
+	],
+	"trackIds": [
+		"netease-track-1817543172",
+		"netease-track-1817544756"
+	],
+	"complete": false
+}

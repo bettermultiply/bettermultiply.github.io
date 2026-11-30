@@ -1,0 +1,9 @@
+---
+import Gallery from '~/components/music/Gallery.astro';
+import MusicLayout from '~/layouts/MusicLayout.astro';
+import { getMusicLibrary } from '~/lib/music/library';
+const { library } = await getMusicLibrary();
+---
+<MusicLayout title="Music · BETMUL" description="独立于音乐平台的私人声音档案：歌单、专辑、音乐人和曲目。">
+	<Gallery library={library} />
+</MusicLayout>

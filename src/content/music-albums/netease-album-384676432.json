@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-384676432",
+	"name": "F.A.C.E.",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/F9moZAvrd_9HfkgaeZqM4g==/109951173488454930.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T14:17:55.597Z",
+	"updatedAt": "2026-10-23T14:17:55.597Z",
+	"source": {
+		"platform": "netease",
+		"id": "384676432",
+		"url": "https://music.163.com/album?id=384676432",
+		"importedAt": "2026-10-23T14:17:55.597Z"
+	},
+	"artistIds": [
+		"netease-artist-15250026"
+	],
+	"trackIds": [
+		"netease-track-3400324674"
+	],
+	"complete": false
+}

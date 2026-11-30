@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-129599552",
+	"name": "Project 2021",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/SLTcRblV3FprDnB-8FVE8Q==/109951166125976045.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T16:59:15.610Z",
+	"updatedAt": "2026-10-23T16:59:15.610Z",
+	"source": {
+		"platform": "netease",
+		"id": "129599552",
+		"url": "https://music.163.com/album?id=129599552",
+		"importedAt": "2026-10-23T16:59:15.610Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"trackIds": [
+		"netease-track-1856753440"
+	],
+	"complete": false
+}

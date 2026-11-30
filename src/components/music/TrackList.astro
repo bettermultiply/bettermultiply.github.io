@@ -1,0 +1,36 @@
+---
+import { musicHref } from '~/lib/music/config';
+import {
+	type TrackRow,
+	artistNames,
+	formatDuration,
+} from '~/lib/music/library';
+import type { MusicLibrary } from '~/lib/music/schema';
+import PlatformLinks from './PlatformLinks.astro';
+
+interface Props {
+	rows: TrackRow[];
+	library: MusicLibrary;
+}
+const { rows, library } = Astro.props;
+---
+
+{rows.length ? (
+	<ol class="music-tracklist">
+		{rows.map(({ track, note }, index) => (
+			<li>
+				<span class="music-track-number">{String(index + 1).padStart(2, '0')}</span>
+				<div class="music-track-title">
+					<a href={musicHref('track', track.id)}>{track.name}</a>
+					<span class="music-track-artist">{track.mediaType === 'video' ? (track.video ? `视频 · P${track.video.page} · UP：${track.video.uploader.name}` : track.source?.platform === 'youtube' ? 'YouTube 视频' : '视频') : artistNames(library, track.artistIds) || '音乐人待补充'}</span>
+					{note && <p class="music-entry-note">{note}</p>}
+					{track.metadataStatus === 'incomplete' && <small>资料待补充</small>}
+				</div>
+				<div class="music-track-actions">
+					<PlatformLinks track={track} compact />
+					<span class="music-duration">{formatDuration(track.durationMs)}</span>
+				</div>
+			</li>
+		))}
+	</ol>
+) : <p class="music-empty-inline">这里还没有曲目。可以通过 GitHub 表单添加，不必先在音乐平台创建歌单。</p>}

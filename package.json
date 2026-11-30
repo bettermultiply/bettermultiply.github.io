@@ -22,7 +22,10 @@
 	"scripts": {
 		"dev": "astro dev",
 		"check": "astro check",
-		"build": "astro check && bunx @biomejs/biome check --write . && astro build",
+		"build": "astro check && astro build",
+		"music:add": "bun scripts/music/cli.ts",
+		"music:validate": "bun scripts/music/cli.ts --validate",
+		"test:music": "bun test scripts/music",
 		"preview": "astro preview",
 		"preview:wrangler": "wrangler pages dev ./dist",
 		"astro": "astro",

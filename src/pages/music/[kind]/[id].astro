@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Detail from '~/components/music/Detail.astro';
+import MusicLayout from '~/layouts/MusicLayout.astro';
+import { musicPaths } from '~/lib/music/config';
+import { allMusicCards, getMusicLibrary } from '~/lib/music/library';
+import { musicLabels } from '~/lib/music/schema';
+
+export const getStaticPaths = (async () => {
+	const { library } = await getMusicLibrary();
+	return allMusicCards(library).map((card) => ({
+		params: { kind: musicPaths[card.kind], id: card.entity.id },
+		props: { card, library },
+	}));
+}) satisfies GetStaticPaths;
+
+const { card, library } = Astro.props;
+---
+<MusicLayout title={`${card.entity.name} · Music · BETMUL`} description={card.entity.description || `${musicLabels[card.kind]}：${card.entity.name}`} socialImage={card.entity.cover}>
+	<nav class="music-breadcrumb" aria-label="面包屑"><a href="/music">Music</a><span>/</span><a href={`/music?type=${card.kind}`}>{musicLabels[card.kind]}</a><span>/</span><span>{card.entity.name}</span></nav>
+	<Detail kind={card.kind} entity={card.entity} library={library} />
+	<a class="music-back-link" href="/music">← 返回全部收藏</a>
+</MusicLayout>

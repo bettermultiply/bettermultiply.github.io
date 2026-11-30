@@ -1,0 +1,44 @@
+{
+	"id": "bilibili-track-924c65b6840a904db531",
+	"name": "【双女】放纵吧~狂欢吧~欢迎来到「即乐世界」",
+	"description": "往下划 哈哈 喜欢吗 点赞吧\n\n原唱：王子健\n翻唱：咩栗x呜米\n混音：小神小神神呐\n修对：葡萄\n曲绘：シマシマ\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/c33f662ac9254051a09c252f554e286f59320225.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:30.646Z",
+	"updatedAt": "2026-10-24T08:26:07.702Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1g6eD6mETA:42012442685",
+		"url": "https://www.bilibili.com/video/BV1g6eD6mETA/?p=1",
+		"importedAt": "2026-10-23T10:16:30.646Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1g6eD6mETA",
+		"cid": 42012442685,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】放纵吧~狂欢吧~欢迎来到「即乐世界」",
+		"partTitle": "【双女】放纵吧~狂欢吧~欢迎来到「即乐世界」",
+		"uploader": {
+			"id": "617459493",
+			"name": "呜米"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc",
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 207000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1g6eD6mETA/?p=1",
+			"origin": "source"
+		}
+	}
+}

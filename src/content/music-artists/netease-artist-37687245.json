@@ -1,0 +1,20 @@
+{
+	"id": "netease-artist-37687245",
+	"name": "Bialystocks",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/jW5rrCWdOTuN-MllIxU6LA==/109951173578753822.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:23.020Z",
+	"updatedAt": "2026-10-23T10:16:50.318Z",
+	"source": {
+		"platform": "netease",
+		"id": "37687245",
+		"url": "https://music.163.com/artist?id=37687245",
+		"importedAt": "2026-10-23T10:16:23.020Z"
+	},
+	"aliases": []
+}

@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-ab6724c0e2f9b1211945",
+	"name": "【双女】“山有木兮木有枝，心悦君兮君不知”「怎叹」",
+	"description": "可是前世与你错过太多事？\n\n原唱：郑鱼\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/2890e3e59252c065f916d5243f60efc43b4e9f20.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T15:47:48.719Z",
+	"updatedAt": "2026-11-07T15:47:48.720Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1RdEe6qEEg:39041368219",
+		"url": "https://www.bilibili.com/video/BV1RdEe6qEEg/?p=1",
+		"importedAt": "2026-11-07T15:47:48.719Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1RdEe6qEEg",
+		"cid": 39041368219,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】“山有木兮木有枝，心悦君兮君不知”「怎叹」",
+		"partTitle": "DemoA (5)",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 223000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1RdEe6qEEg/?p=1",
+			"origin": "source"
+		}
+	}
+}

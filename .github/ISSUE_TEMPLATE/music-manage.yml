@@ -1,0 +1,116 @@
+name: 新建 / 维护歌单与收藏
+description: 创建博客歌单，编排曲序，修改说明，或管理收藏展示
+title: '[Music] 维护收藏'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        仅仓库拥有者的请求会执行。条目 ID 可在音乐详情页找到。
+        留空字段保持不变；说明、备注、标签、封面、曲目和音乐人 ID 可填 `!clear` 清空。
+        删除操作会真正移除音乐人或曲目；移出歌单或隐藏条目不会删除资料。Issue 和笔记均公开。
+  - type: dropdown
+    id: operation
+    attributes:
+      label: 操作
+      options:
+        - create-playlist · 新建博客歌单
+        - update-playlist · 保存歌单名称与完整曲序
+        - create-artist · 新建音乐人资料
+        - assign-artists · 批量补充曲目音乐人
+        - edit · 修改展示资料
+        - delete · 删除音乐人或曲目
+        - add-tracks · 向歌单加入已有曲目
+        - remove-tracks · 从歌单移出曲目
+        - move-track · 移动歌单中的曲目
+        - collect · 加入收藏封面墙
+        - uncollect · 从封面墙隐藏
+        - preview-import · 预览来源歌单或专辑的变化（不保存）
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: 条目标识
+      description: 新建歌单或手动音乐人不填；其他操作填 类型:ID。类型为 playlist、album、artist 或 track。
+      placeholder: playlist:local-playlist-xxxxxxxxxxxx
+  - type: textarea
+    id: tracks
+    attributes:
+      label: 曲目 ID
+      description: '保存完整曲序、增删移动或批量关联时使用；逗号或换行分隔，不带 track: 前缀。update-playlist 填 !clear 清空歌单；move-track 只填一首。'
+      placeholder: netease-track-186016
+  - type: input
+    id: position
+    attributes:
+      label: 目标位置
+      description: 仅移动曲目时填写，从 1 开始。
+      placeholder: '1'
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      description: 新建歌单或音乐人时必填，修改资料时可选。
+  - type: textarea
+    id: description
+    attributes:
+      label: 说明
+      description: 可选。填 !clear 清空。
+  - type: textarea
+    id: note
+    attributes:
+      label: 我的备注
+      description: 可选，公开展示。填 !clear 清空。
+  - type: input
+    id: tags
+    attributes:
+      label: 标签
+      description: 逗号分隔；修改时替换现有标签。填 !clear 清空。
+  - type: input
+    id: cover
+    attributes:
+      label: 封面链接
+      description: HTTPS 图片地址，或 /music/ 下的本地资源。填 !clear 清空。
+  - type: dropdown
+    id: featured
+    attributes:
+      label: 置顶
+      options:
+        - 保持不变
+        - 是
+        - 否
+  - type: dropdown
+    id: wall
+    attributes:
+      label: 封面墙
+      description: 控制条目是否出现在收藏封面墙；不会删除资料。
+      options:
+        - 保持不变
+        - 显示
+        - 隐藏
+  - type: textarea
+    id: artists
+    attributes:
+      label: 音乐人 ID
+      description: 修改曲目/专辑或批量关联时使用。填已存在的音乐人 ID，逗号或换行分隔；!clear 清空关联。
+  - type: textarea
+    id: links
+    attributes:
+      label: 平台链接 JSON
+      description: '仅修改曲目资料时可选。支持 netease、qq、kugou、spotify、bilibili；必须是 HTTPS，null 移除对应链接。'
+      placeholder: '{"spotify":"https://open.spotify.com/track/...","qq":null}'
+  - type: textarea
+    id: accounts
+    attributes:
+      label: 音乐人平台账号 JSON
+      description: '仅编辑音乐人时可选。数组项包含 platform（netease、qq、kugou、spotify、bilibili）、id、url、name；会替换该音乐人的附加平台账号，来源平台无需重复填写。'
+      placeholder: '[{"platform":"bilibili","id":"745493","url":"https://space.bilibili.com/745493","name":"咩栗"}]'
+  - type: input
+    id: aliases
+    attributes:
+      label: 音乐人别名
+      description: 仅新建或编辑音乐人时可选。逗号分隔；!clear 清空。
+  - type: input
+    id: related
+    attributes:
+      label: 关联曲目 ID
+      description: 仅编辑视频收藏时可选。填已有曲目 ID，!clear 移除关联；不合并或删除独立视频收藏。

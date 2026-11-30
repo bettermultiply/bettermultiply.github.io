@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-cb8beb3c435be15f97a3",
+	"name": "「木偶戏」“你看台上台下角色跟着反转”",
+	"description": "木偶提线怪事又成一桩美谈。\n\n原唱：玥夏\n翻唱：咩栗x呜米\n混音：蓝欣\n修对：葡萄\n曲绘：シマシマ\n视频：宿山青",
+	"note": "",
+	"tags": [],
+	"cover": "https://i1.hdslb.com/bfs/archive/d684ae35d65652fa496ac90d9835ac468402ac43.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T16:15:49.008Z",
+	"updatedAt": "2026-11-07T16:15:49.008Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1yL486ZE5V:43360455356",
+		"url": "https://www.bilibili.com/video/BV1yL486ZE5V/?p=1",
+		"importedAt": "2026-11-07T16:15:49.008Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1yL486ZE5V",
+		"cid": 43360455356,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "「木偶戏」“你看台上台下角色跟着反转”",
+		"partTitle": "木偶戏",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 174000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1yL486ZE5V/?p=1",
+			"origin": "source"
+		}
+	}
+}

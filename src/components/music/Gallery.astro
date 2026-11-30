@@ -1,0 +1,68 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import { musicIssueUrl } from '~/lib/music/config';
+import { sortedMusicCards } from '~/lib/music/library';
+import { type MusicLibrary, musicKinds, musicLabels } from '~/lib/music/schema';
+import Detail from './Detail.astro';
+
+interface Props {
+	library: MusicLibrary;
+}
+const { library } = Astro.props;
+const cards = sortedMusicCards(library);
+const wallCards = cards.filter((card) => card.inWall);
+const gridCards = cards.filter((card) => card.inGrid);
+const countByKind = (
+	entries: typeof cards,
+	kind: (typeof musicKinds)[number],
+) => entries.filter((card) => card.kind === kind).length;
+---
+
+<section class="music-intro">
+	<div><p class="music-eyebrow">BETMUL / A PERSONAL MUSIC ARCHIVE</p><h1>留住喜欢的<span>声音。</span></h1><p class="music-intro-copy">一些歌单，一些音乐人。<br />不属于某个平台，只属于那些想要记住的时刻。</p></div>
+	<div class="music-intro-aside"><span class="music-index-number">01 — ∞</span><p>LISTEN ELSEWHERE.<br />KEEP IT HERE.</p><a href={musicIssueUrl('music-import.yml')} target="_blank" rel="noopener noreferrer">添加到收藏 <Icon name="ri:add-line" /></a></div>
+</section>
+
+
+<music-gallery>
+	<div class="music-toolbar" data-music-controls hidden>
+		<div class="music-filters" role="group" aria-label="按内容类型筛选">
+			<button type="button" data-filter="all" aria-pressed="true">全部 <span>{wallCards.length}</span></button>
+			{musicKinds.map((kind) => (
+				<button type="button" data-filter={kind} aria-pressed="false">
+					{musicLabels[kind]}{' '}
+					<span
+						data-music-count-kind
+						data-grid-count={countByKind(gridCards, kind)}
+					>{countByKind(gridCards, kind)}</span>
+				</button>
+			))}
+		</div>
+		<div class="music-search-sort"><label class="music-search"><Icon name="ri:search-line" /><span class="sr-only">搜索收藏</span><input type="search" placeholder="搜索名称、音乐人、标签…" data-music-search /></label><label class="music-sort"><span class="sr-only">排序</span><select data-music-sort><option value="featured">精选优先</option><option value="updated">最近更新</option><option value="name">名称排序</option></select></label></div>
+	</div>
+	<div class="music-gallery-meta"><span>THE COLLECTION</span><p data-music-count aria-live="polite" aria-atomic="true">{wallCards.length} 件收藏</p></div>
+	<div class="music-grid" data-music-grid data-layout="wall">
+		{cards.map((card, index) => (
+			<article class="music-card" data-music-card data-size={card.size} data-span={card.span} data-key={`${card.kind}-${card.entity.id}`} data-kind={card.kind} data-name={card.entity.name} data-wall={String(card.inWall)} data-grid={String(card.inGrid)} data-wall-subtitle={card.subtitle} data-grid-subtitle={card.gridSubtitle} data-search={card.searchTerms.join(' ').toLocaleLowerCase()} data-updated={card.sortUpdatedAt} data-featured={String(card.entity.featured)} data-rank={index} style={`--entry-accent: ${card.entity.accent}`} hidden={!card.inWall}>
+				<a href={card.href} class="music-card-link" data-music-open data-astro-prefetch="false">
+					<div class="music-card-art">
+						{card.cover ? <Image src={card.cover} alt="" loading={index < 6 ? 'eager' : 'lazy'} width={800} height={800} referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{card.entity.name.slice(0, 2)}</span><small>{musicLabels[card.kind]}</small></div>}
+						<span class="music-card-type">{'mediaType' in card.entity && card.entity.mediaType === 'video' ? '视频' : musicLabels[card.kind]}</span>
+						<span class="music-card-arrow" aria-hidden="true">↗</span>
+						{card.entity.featured && <span class="music-card-featured" title="精选" aria-label="精选">✳</span>}
+					</div>
+					<div class="music-card-caption"><h2>{card.entity.name}</h2><p data-music-card-subtitle>{card.subtitle}</p></div>
+				</a>
+				<template data-music-template><Detail kind={card.kind} entity={card.entity} library={library} inline /></template>
+			</article>
+		))}
+	</div>
+	<p class="music-no-results" data-music-empty hidden={wallCards.length > 0}>{wallCards.length === 0 ? '还没有收藏，添加喜欢的歌曲或视频吧。' : '还没有符合条件的收藏，试试其他关键词或分类。'}</p>
+</music-gallery>
+
+<section class="music-outro"><p>歌单在这里，音乐在别处。</p><span>不存储音频 · 不提供站内播放 · 独立保存收藏</span><a href="/music/manage">进入维护控制台 ↗</a></section>
+
+<script>
+	import '../../scripts/music-gallery';
+</script>

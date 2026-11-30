@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-72302768",
+	"name": "u must have some balls不得虚",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/KxsSfrKXgOzDpKcVbl07Dg==/109951164881662719.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T14:23:43.292Z",
+	"updatedAt": "2026-10-23T14:23:43.292Z",
+	"source": {
+		"platform": "netease",
+		"id": "72302768",
+		"url": "https://music.163.com/album?id=72302768",
+		"importedAt": "2026-10-23T14:23:43.292Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"trackIds": [
+		"netease-track-1301574693"
+	],
+	"complete": false
+}

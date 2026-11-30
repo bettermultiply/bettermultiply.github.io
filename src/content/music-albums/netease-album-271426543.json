@@ -1,0 +1,26 @@
+{
+	"id": "netease-album-271426543",
+	"name": "午夜鬼鬼子 Dance With The Devil ダンス",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/Bd5XCu4A58tmiiQuvHUY7A==/109951170969134292.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-10-23T17:25:53.787Z",
+	"updatedAt": "2026-10-23T17:25:53.787Z",
+	"source": {
+		"platform": "netease",
+		"id": "271426543",
+		"url": "https://music.163.com/album?id=271426543",
+		"importedAt": "2026-10-23T17:25:53.787Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"trackIds": [
+		"netease-track-2703093982"
+	],
+	"complete": false
+}

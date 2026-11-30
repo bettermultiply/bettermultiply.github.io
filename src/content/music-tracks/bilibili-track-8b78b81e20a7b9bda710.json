@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-8b78b81e20a7b9bda710",
+	"name": "【咩栗x呜米】不安全出口【原创曲/手书pv】",
+	"description": "祝我们出逃一切愉悦顺利——\n\nMeUmy第三张专辑「第三人称」首支原创曲\n原唱：咩栗/呜米\n制作人：AiChen\n作曲：AiChen\n编曲：AiChen\n作词：北极星Polaris_D\n混音/母带：阿姆斯特朗\n音频编辑：月才企划\n曲绘：双响人\n世界观：双响人  BV1KogkzrE9p\n故事脚本：净界  https://b23.tv/ysfKLpo  \n雪山场景：シマシマ\n视频/场景制作：齐藤樂樂\n出品：@VirtualUnion",
+	"note": "",
+	"tags": [],
+	"cover": "https://i1.hdslb.com/bfs/archive/e741b53161a64cfad4d2ca53f83e5b7d05973d4a.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T16:01:49.206Z",
+	"updatedAt": "2026-11-07T16:01:49.206Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1AQNW6WEhu:39935344809",
+		"url": "https://www.bilibili.com/video/BV1AQNW6WEhu/?p=1",
+		"importedAt": "2026-11-07T16:01:49.206Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1AQNW6WEhu",
+		"cid": 39935344809,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【咩栗x呜米】不安全出口【原创曲/手书pv】",
+		"partTitle": "不安全出口PV最终",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 171000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1AQNW6WEhu/?p=1",
+			"origin": "source"
+		}
+	}
+}

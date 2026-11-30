@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-bd53576fe36b5c13c526",
+	"name": "【双人翻唱】请批准吧灯神先生！「呜米x咩栗」",
+	"description": "我的愿望是——\n好多三连！！！\n\n本家：BV1GzV36pE5h@TRAP_CHICK  \n翻唱：呜米x咩栗\n混音：小神小神神呐",
+	"note": "",
+	"tags": [],
+	"cover": "https://i2.hdslb.com/bfs/archive/02df7477faebb7acecdb8eb19975f9803ee7698e.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:30.743Z",
+	"updatedAt": "2026-10-23T12:47:46.703Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1cVMJ61EXo:39786121841",
+		"url": "https://www.bilibili.com/video/BV1cVMJ61EXo/?p=1",
+		"importedAt": "2026-10-23T10:16:30.743Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1cVMJ61EXo",
+		"cid": 39786121841,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双人翻唱】请批准吧灯神先生！「呜米x咩栗」",
+		"partTitle": "【双人翻唱】请批准吧灯神先生！「呜米x咩栗」",
+		"uploader": {
+			"id": "617459493",
+			"name": "呜米"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc"
+	],
+	"durationMs": 163000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1cVMJ61EXo/?p=1",
+			"origin": "source"
+		}
+	}
+}

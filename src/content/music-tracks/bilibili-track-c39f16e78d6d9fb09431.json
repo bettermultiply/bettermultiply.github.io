@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-c39f16e78d6d9fb09431",
+	"name": "【双女】“可我看不清你也看不清自己。”「雾里」",
+	"description": "我在这关上了门就能创造动人旋律堵住他们的心。\n\n原唱：姚六一\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/fe3d38140a75f7ab3ffdc6732d81ea1763031979.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-08T06:45:24.179Z",
+	"updatedAt": "2026-11-08T06:45:24.179Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1vxDWBnE88:37382785638",
+		"url": "https://www.bilibili.com/video/BV1vxDWBnE88/?p=1",
+		"importedAt": "2026-11-08T06:45:24.179Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1vxDWBnE88",
+		"cid": 37382785638,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】“可我看不清你也看不清自己。”「雾里」",
+		"partTitle": "4月10日",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 249000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1vxDWBnE88/?p=1",
+			"origin": "source"
+		}
+	}
+}

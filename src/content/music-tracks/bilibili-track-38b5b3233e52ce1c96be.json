@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-38b5b3233e52ce1c96be",
+	"name": "【双女】躲在超市后门唱歌的俩女人「Night Dancer」",
+	"description": "总之陪一个\n\n原唱：imase\n翻唱：呜米/咩栗\n曲绘：シマシマ\n混音：月才企划 \n视频：璇玑坊",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/e66ff6f51e89e608c46a1944b85318cab988a768.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T15:51:35.227Z",
+	"updatedAt": "2026-11-07T15:51:35.228Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1szTn6QEQY:39598687970",
+		"url": "https://www.bilibili.com/video/BV1szTn6QEQY/?p=1",
+		"importedAt": "2026-11-07T15:51:35.227Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1szTn6QEQY",
+		"cid": 39598687970,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】躲在超市后门唱歌的俩女人「Night Dancer」",
+		"partTitle": "【双女】躲在超市后门唱歌的俩女人「Night Dancer」",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 208000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1szTn6QEQY/?p=1",
+			"origin": "source"
+		}
+	}
+}

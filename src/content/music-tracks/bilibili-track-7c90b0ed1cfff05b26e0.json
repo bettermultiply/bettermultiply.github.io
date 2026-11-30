@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-7c90b0ed1cfff05b26e0",
+	"name": "“如果让你选出五个你最爱的人”",
+	"description": "初衷从未更改\n祝愿你能成为自己的光\n好好爱自己❤\n如果你成为小米星，呜米也会爱你\n\n原唱：银河快递/张碧晨\n翻唱：呜米\n混音+和声编写：Tachibana太太\n曲绘：玉枫\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/a3c4d67e4e74f6a9032c90be9f1ba86022441617.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-07T17:01:54.950Z",
+	"updatedAt": "2026-11-07T17:01:54.950Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1EUVc6iELB:38657331156",
+		"url": "https://www.bilibili.com/video/BV1EUVc6iELB/?p=1",
+		"importedAt": "2026-11-07T17:01:54.950Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1EUVc6iELB",
+		"cid": 38657331156,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "“如果让你选出五个你最爱的人”",
+		"partTitle": "22222222",
+		"uploader": {
+			"id": "617459493",
+			"name": "呜米"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc"
+	],
+	"durationMs": 328000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1EUVc6iELB/?p=1",
+			"origin": "source"
+		}
+	}
+}

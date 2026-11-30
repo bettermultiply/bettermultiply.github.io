@@ -1,0 +1,41 @@
+name: Validate music collection
+on:
+  pull_request:
+    paths:
+      - 'src/content/music-*/**'
+      - 'src/lib/music/**'
+      - 'src/pages/music/**'
+      - 'src/components/music/**'
+      - 'src/layouts/MusicLayout.astro'
+      - 'src/scripts/music-console.ts'
+      - 'src/styles/music.css'
+      - 'scripts/music/**'
+      - '.github/workflows/music*.yml'
+      - '.github/ISSUE_TEMPLATE/music*.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/music-*/**'
+      - 'src/lib/music/**'
+      - 'src/pages/music/**'
+      - 'src/components/music/**'
+      - 'src/layouts/MusicLayout.astro'
+      - 'src/scripts/music-console.ts'
+      - 'src/styles/music.css'
+      - 'scripts/music/**'
+      - '.github/workflows/music*.yml'
+      - '.github/ISSUE_TEMPLATE/music*.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.2.4'
+      - run: bun install --no-save
+      - run: bun run test:music
+      - run: bun run music:validate
+      - run: bun run check

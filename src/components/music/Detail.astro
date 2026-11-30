@@ -1,0 +1,121 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import { musicHref, musicIssueUrl } from '~/lib/music/config';
+import {
+	artistNames,
+	formatDuration,
+	formatMusicDate,
+	relatedTracks,
+} from '~/lib/music/library';
+import {
+	type MusicEntity,
+	type MusicKind,
+	type MusicLibrary,
+	musicLabels,
+} from '~/lib/music/schema';
+import PlatformLinks from './PlatformLinks.astro';
+import TrackList from './TrackList.astro';
+
+interface Props {
+	kind: MusicKind;
+	entity: MusicEntity;
+	library: MusicLibrary;
+	inline?: boolean;
+}
+const { kind, entity, library, inline = false } = Astro.props;
+const Heading = inline ? 'h2' : 'h1';
+const rows = relatedTracks(library, kind, entity);
+const artists =
+	'artistIds' in entity
+		? library.artists.filter((artist) => entity.artistIds.includes(artist.id))
+		: [];
+const playlists =
+	kind === 'track'
+		? library.playlists.filter(
+				(playlist) =>
+					playlist.collected &&
+					playlist.entries.some((entry) => entry.trackId === entity.id),
+			)
+		: [];
+const albums =
+	kind === 'artist'
+		? library.albums.filter(
+				(album) => album.collected && album.artistIds.includes(entity.id),
+			)
+		: [];
+const album =
+	'albumId' in entity
+		? library.albums.find((album) => album.id === entity.albumId)
+		: undefined;
+const video = 'video' in entity ? entity.video : undefined;
+const relatedTrack =
+	'relatedTrackId' in entity
+		? library.tracks.find((track) => track.id === entity.relatedTrackId)
+		: undefined;
+const relatedVideos =
+	kind === 'track'
+		? library.tracks.filter(
+				(track) => track.collected && track.relatedTrackId === entity.id,
+			)
+		: [];
+const sourceLabel = entity.source
+	? {
+			netease: '网易云音乐',
+			qq: 'QQ 音乐',
+			bilibili: 'Bilibili',
+			spotify: 'Spotify',
+			apple: 'Apple Music',
+			youtube: 'YouTube',
+		}[entity.source.platform]
+	: '';
+---
+
+<article class:list={['music-detail', { 'music-detail-inline': inline }]} style={`--entry-accent: ${entity.accent}`}>
+	<div class="music-detail-art">
+		{entity.cover ? <Image src={entity.cover} alt={`${entity.name}封面`} width={640} height={640} loading="lazy" referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{entity.name.slice(0, 2)}</span><small>{musicLabels[kind]}</small></div>}
+		<p class="music-detail-caption">{musicLabels[kind]} / 个人收藏</p>
+	</div>
+	<div class="music-detail-content">
+		<div class="music-detail-topline">
+			<span class="music-eyebrow">{musicLabels[kind]} {entity.featured && ' · 精选'}</span>
+			{inline && <button type="button" class="music-close" data-music-close aria-label="收起详情"><Icon name="ri:close-line" is:inline /></button>}
+		</div>
+		<Heading class="music-detail-heading">{entity.name}</Heading>
+		{artists.length > 0 && <div class="music-artist-links">{artists.map((artist) => <a href={musicHref('artist', artist.id)}>{artist.name}</a>)}</div>}
+		<div class="music-detail-meta">
+			{kind !== 'track' && <span>{rows.length} 首{kind === 'artist' ? '收藏曲目' : '曲目'}</span>}
+			{'releaseDate' in entity && entity.releaseDate && <span>{entity.releaseDate}</span>}
+			{'durationMs' in entity && <span>{formatDuration(entity.durationMs)}</span>}
+			{video && <span>视频收藏 · P{video.page} / {video.pageCount}</span>}
+			{'mediaType' in entity && entity.mediaType === 'video' && !video && <span>视频收藏</span>}
+			{album && <a href={musicHref('album', album.id)}>{album.name}</a>}
+			{'complete' in entity && !entity.complete && <span>关联专辑 · 尚未完整导入</span>}
+		</div>
+		{video && <p class="music-fineprint">原视频：{video.videoTitle}<br />分 P：{video.partTitle || `P${video.page}`} · {video.bvid}<br />投稿者：<a href={`https://space.bilibili.com/${video.uploader.id}`} target="_blank" rel="noopener noreferrer">{video.uploader.name} ↗</a>（不自动视为音乐人）</p>}
+		{relatedTrack && <p class="music-fineprint">关联曲目：<a href={musicHref('track', relatedTrack.id)}>{relatedTrack.name}</a>（独立保留此视频版本）</p>}
+		{relatedVideos.length > 0 && <section class="music-related"><h2>相关视频版本</h2><ul>{relatedVideos.map((track) => <li><a href={musicHref('track', track.id)}>{track.name} ↗</a></li>)}</ul></section>}
+		{entity.description && <p class="music-description">{entity.description}</p>}
+		{entity.note && <blockquote class="music-personal-note">{entity.note}</blockquote>}
+		{entity.tags.length > 0 && <ul class="music-tags" aria-label="标签">{entity.tags.map((tag) => <li>{tag}</li>)}</ul>}
+		{kind === 'artist' && 'aliases' in entity && <>
+			<PlatformLinks artist={entity} />
+			<p class="music-fineprint">平台主页链接，方便跳转到对应音乐人页面。未展示的平台尚未检查。</p>
+		</>}
+		{kind === 'track' && 'links' in entity ? <>
+			<PlatformLinks track={entity} />
+			<p class="music-fineprint">链接表示平台条目，不保证会员或地区条件下均可播放。未展示的平台尚未检查。</p>
+			{playlists.length > 0 && <section class="music-related"><h2>收录在这些歌单</h2><ul>{playlists.map((playlist) => <li><a href={musicHref('playlist', playlist.id)}>{playlist.name} <span>↗</span></a></li>)}</ul></section>}
+		</> : <section class="music-track-section" aria-label={kind === 'artist' ? '收藏的曲目' : '曲目列表'}><h2>{kind === 'artist' ? '我收藏的曲目' : '曲目列表'}</h2><TrackList rows={rows} library={library} /></section>}
+		{albums.length > 0 && <section class="music-related"><h2>收藏的专辑</h2><ul>{albums.map((item) => <li><a href={musicHref('album', item.id)}>{item.name}<span>{artistNames(library, item.artistIds)}</span></a></li>)}</ul></section>}
+		<footer class="music-detail-footer">
+			<span>更新于 {formatMusicDate(entity.updatedAt)}</span>
+			<div>
+				{inline && <a href={musicHref(kind, entity.id)}>独立页面 ↗</a>}
+				<a href={musicIssueUrl('music-manage.yml', kind, entity.id)} target="_blank" rel="noopener noreferrer">维护此条目 ↗</a>
+			</div>
+		</footer>
+		<p class="music-entry-id">条目标识：<code>{kind}:{entity.id}</code></p>
+		{entity.source && <p class="music-fineprint">{kind === 'playlist' ? '独立快照' : '来源'} · <a href={entity.source.url} target="_blank" rel="noopener noreferrer">{sourceLabel} ↗</a> · 导入于 {formatMusicDate(entity.source.importedAt)}。来源变化不会自动删除本地收藏。</p>}
+	</div>
+</article>

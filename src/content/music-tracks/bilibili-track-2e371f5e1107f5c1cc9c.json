@@ -1,0 +1,44 @@
+{
+	"id": "bilibili-track-2e371f5e1107f5c1cc9c",
+	"name": "【双女】点香行叩拜，问神在不在「天灵灵地灵灵」",
+	"description": "天灵灵地灵灵 \n\n原唱：是可乐鸭\n翻唱：咩栗x呜米\n混音：小神小神神呐\n修对：葡萄\n曲绘：シマシマ",
+	"note": "",
+	"tags": [],
+	"cover": "https://i1.hdslb.com/bfs/archive/8e3b0dffe1585d29acadb97e3414717cf7513a6e.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:30.675Z",
+	"updatedAt": "2026-10-24T08:25:46.559Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1ikYT6YEm6:41787263230",
+		"url": "https://www.bilibili.com/video/BV1ikYT6YEm6/?p=1",
+		"importedAt": "2026-10-23T10:16:30.675Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1ikYT6YEm6",
+		"cid": 41787263230,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】点香行叩拜，问神在不在「天灵灵地灵灵」",
+		"partTitle": "天灵灵地灵灵",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-9b5eee88387854af7801",
+		"bilibili-artist-84b84c4f1d8247cb51fc"
+	],
+	"durationMs": 201000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1ikYT6YEm6/?p=1",
+			"origin": "source"
+		}
+	}
+}

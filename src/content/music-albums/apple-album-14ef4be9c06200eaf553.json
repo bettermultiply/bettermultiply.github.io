@@ -1,0 +1,27 @@
+{
+	"id": "apple-album-14ef4be9c06200eaf553",
+	"name": "LEGEND",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/21/31/5b21317e-a5d3-800e-39b5-b4d4c69af2b1/4547366860191.jpg/1000x1000bb.jpg",
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-11-30T16:08:30.389Z",
+	"updatedAt": "2026-11-30T16:08:30.389Z",
+	"source": {
+		"platform": "apple",
+		"id": "6827473825",
+		"url": "https://music.apple.com/jp/album/lonely/6827473825?i=6827473836",
+		"importedAt": "2026-11-30T16:08:30.389Z"
+	},
+	"artistIds": [
+		"apple-artist-79f325f69815147a2e89"
+	],
+	"releaseDate": "2026-11-11",
+	"trackIds": [
+		"apple-track-970887c482247b1725fc"
+	],
+	"complete": false
+}

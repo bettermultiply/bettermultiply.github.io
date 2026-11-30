@@ -1,0 +1,31 @@
+{
+	"id": "netease-artist-15250026",
+	"name": "キタニタツヤ",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/2Dc8n60RU20yFUs0XvQUaQ==/109951169237878353.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T14:17:40.941Z",
+	"updatedAt": "2026-10-23T14:17:55.597Z",
+	"source": {
+		"platform": "netease",
+		"id": "15250026",
+		"url": "https://music.163.com/artist?id=15250026",
+		"importedAt": "2026-10-23T14:17:40.941Z"
+	},
+	"aliases": [
+		"こんにちは谷田さん"
+	],
+	"accounts": [
+		{
+			"platform": "netease",
+			"id": "15250026",
+			"url": "https://music.163.com/artist?id=15250026",
+			"importedAt": "2026-10-23T14:17:40.941Z",
+			"name": "キタニタツヤ"
+		}
+	]
+}

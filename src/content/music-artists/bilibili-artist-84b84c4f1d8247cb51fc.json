@@ -1,0 +1,20 @@
+{
+	"id": "bilibili-artist-84b84c4f1d8247cb51fc",
+	"name": "呜米",
+	"description": "一起留下这个夏天属于我们的回忆吧\nbilibili 知名UP主、直播高能主播",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/face/28984d7f3693f068c0ccdb7ce61702dc0bae8866.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T12:47:37.531Z",
+	"updatedAt": "2026-10-23T12:47:44.207Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "617459493",
+		"url": "https://space.bilibili.com/617459493",
+		"importedAt": "2026-10-23T12:47:37.531Z"
+	},
+	"aliases": []
+}

@@ -1,0 +1,33 @@
+{
+	"id": "netease-track-1976065737",
+	"name": "绝命雪糕子 The Breaking Ice cream",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p2.music.126.net/expg_ajOdOM5e5Tv9P2Zuw==/109951166907557661.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T17:03:02.054Z",
+	"updatedAt": "2026-10-23T17:03:02.054Z",
+	"source": {
+		"platform": "netease",
+		"id": "1976065737",
+		"url": "https://music.163.com/song?id=1976065737",
+		"importedAt": "2026-10-23T17:03:02.054Z"
+	},
+	"artistIds": [
+		"netease-artist-1211055"
+	],
+	"albumId": "netease-album-138566458",
+	"durationMs": 170031,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"netease": {
+			"url": "https://music.163.com/song?id=1976065737",
+			"origin": "source"
+		}
+	}
+}

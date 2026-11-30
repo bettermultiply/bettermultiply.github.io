@@ -1,0 +1,44 @@
+{
+	"id": "bilibili-track-97c784f1b298e04b22ab",
+	"name": "【双女】“道爷我成啦哈哈哈！！！”「坐 忘 道」",
+	"description": "娃儿，你着相了！！！！！\n\n原唱：王朝1982《坐忘道》\n翻唱：咩栗x呜米\n混音：小神小神神呐\n曲绘：シマシマ\nQ版曲绘：wholemeal\n歌词排版：不胜酒力的春",
+	"note": "",
+	"tags": [],
+	"cover": "https://i0.hdslb.com/bfs/archive/4088a0d890894e3c9866b1b2ef8f023da6a56684.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T12:44:31.861Z",
+	"updatedAt": "2026-10-24T08:25:54.450Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1PooYBkEso:37747360316",
+		"url": "https://www.bilibili.com/video/BV1PooYBkEso/?p=1",
+		"importedAt": "2026-10-23T12:44:31.861Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1PooYBkEso",
+		"cid": 37747360316,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】“道爷我成啦哈哈哈！！！”「坐 忘 道」",
+		"partTitle": "【双女】“道爷我成啦哈哈哈！！！”「坐 忘 道」",
+		"uploader": {
+			"id": "745493",
+			"name": "咩栗"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc",
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 173000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1PooYBkEso/?p=1",
+			"origin": "source"
+		}
+	}
+}

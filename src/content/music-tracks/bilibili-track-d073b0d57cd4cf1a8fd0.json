@@ -1,0 +1,43 @@
+{
+	"id": "bilibili-track-d073b0d57cd4cf1a8fd0",
+	"name": "【双女】“腐烂的生命啊，它化作了飞鸟...”「告死鸟」",
+	"description": "悠悠天边~\n\n本家：BV1Y2oNB1ESs\n翻唱：咩栗x呜米\n和声编制：Tachibana太太\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+	"note": "",
+	"tags": [],
+	"cover": "https://i2.hdslb.com/bfs/archive/0782f209ce074b5078de25362072ce952c5dfc3d.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-11-08T06:45:24.272Z",
+	"updatedAt": "2026-11-08T06:45:24.272Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV1eU9aBEE6m:37989843744",
+		"url": "https://www.bilibili.com/video/BV1eU9aBEE6m/?p=1",
+		"importedAt": "2026-11-08T06:45:24.272Z"
+	},
+	"mediaType": "video",
+	"video": {
+		"bvid": "BV1eU9aBEE6m",
+		"cid": 37989843744,
+		"page": 1,
+		"pageCount": 1,
+		"videoTitle": "【双女】“腐烂的生命啊，它化作了飞鸟...”「告死鸟」",
+		"partTitle": "PV 告死鸟",
+		"uploader": {
+			"id": "617459493",
+			"name": "呜米"
+		}
+	},
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc"
+	],
+	"durationMs": 237000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV1eU9aBEE6m/?p=1",
+			"origin": "source"
+		}
+	}
+}

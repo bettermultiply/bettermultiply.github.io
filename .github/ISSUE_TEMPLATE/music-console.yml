@@ -1,0 +1,17 @@
+name: 音乐控制台请求
+description: 由 /music/manage 控制台自动生成，通常无需手动填写
+title: '[Music] 控制台请求'
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此表单由站内音乐控制台生成并预填。请直接点击 **Submit new issue**。
+        请求会经过同一套校验；失败时会在 Issue 中说明原因，不会写入不完整的数据。
+  - type: textarea
+    id: request
+    attributes:
+      label: 控制请求
+      description: 自动生成的操作 JSON。除非你清楚字段含义，否则不要修改。
+      placeholder: '{"operation":"..."}'
+    validations:
+      required: true

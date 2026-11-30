@@ -1,0 +1,16 @@
+---
+import ScaffoldLayout from './ScaffoldLayout.astro';
+import '~/styles/music.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+	socialImage?: string;
+}
+---
+
+<ScaffoldLayout {...Astro.props} currentNav="Music">
+	<div class="music-shell" lang="zh-CN">
+		<slot />
+	</div>
+</ScaffoldLayout>

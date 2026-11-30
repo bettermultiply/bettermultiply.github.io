@@ -1,0 +1,20 @@
+{
+	"id": "bilibili-artist-9b5eee88387854af7801",
+	"name": "咩栗",
+	"description": "电击小羊，羊名立万✨    ❖微博:电击咩阿栗❖\nbilibili 知名UP主、直播高能主播",
+	"note": "",
+	"tags": [],
+	"cover": "https://i2.hdslb.com/bfs/face/5c26e72882e93fca4051a4ef4449f28f943d4cb8.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T13:12:31.256Z",
+	"updatedAt": "2026-10-23T13:12:31.256Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "745493",
+		"url": "https://space.bilibili.com/745493",
+		"importedAt": "2026-10-23T13:12:31.256Z"
+	},
+	"aliases": []
+}

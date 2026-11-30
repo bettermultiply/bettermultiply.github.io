@@ -1,0 +1,33 @@
+{
+	"id": "netease-track-2082403903",
+	"name": "幸せのまわり道",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://p1.music.126.net/-lXYc49e0i2SGd2rcXxuaw==/109951168917107063.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-10-23T10:16:23.277Z",
+	"updatedAt": "2026-10-23T10:16:23.277Z",
+	"source": {
+		"platform": "netease",
+		"id": "2082403903",
+		"url": "https://music.163.com/song?id=2082403903",
+		"importedAt": "2026-10-23T10:16:23.277Z"
+	},
+	"artistIds": [
+		"netease-artist-37687245"
+	],
+	"albumId": "netease-album-174847102",
+	"durationMs": 225960,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"netease": {
+			"url": "https://music.163.com/song?id=2082403903",
+			"origin": "source"
+		}
+	}
+}

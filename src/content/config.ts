@@ -1,4 +1,10 @@
 import { defineCollection, z } from 'astro:content';
+import {
+	albumSchema,
+	artistSchema,
+	playlistSchema,
+	trackSchema,
+} from '../lib/music/schema';
 
 const hideElements = z.enum([
 	'title',
@@ -36,4 +42,8 @@ const posts = defineCollection({
 
 export const collections = {
 	posts,
+	'music-artists': defineCollection({ type: 'data', schema: artistSchema }),
+	'music-tracks': defineCollection({ type: 'data', schema: trackSchema }),
+	'music-playlists': defineCollection({ type: 'data', schema: playlistSchema }),
+	'music-albums': defineCollection({ type: 'data', schema: albumSchema }),
 };

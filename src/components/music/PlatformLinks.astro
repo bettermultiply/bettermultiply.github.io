@@ -1,0 +1,48 @@
+---
+import { Icon } from 'astro-icon/components';
+import { artistAccounts } from '~/lib/music/artists';
+import type { MusicArtist, MusicTrack } from '~/lib/music/schema';
+
+interface Props {
+	track?: MusicTrack;
+	artist?: MusicArtist;
+	compact?: boolean;
+}
+const { track, artist, compact = false } = Astro.props;
+const platforms = {
+	netease: { label: '网易云音乐', icon: 'ri:netease-cloud-music-fill' },
+	qq: { label: 'QQ 音乐', icon: 'ri:music-2-line' },
+	bilibili: { label: 'Bilibili', icon: 'ri:bilibili-fill' },
+	kugou: { label: '酷狗音乐', icon: 'ri:headphone-line' },
+	spotify: { label: 'Spotify', icon: 'ri:spotify-fill' },
+	apple: { label: 'Apple Music', icon: 'ri:apple-fill' },
+	youtube: { label: 'YouTube', icon: 'ri:youtube-fill' },
+} as const;
+const trackLinks = track
+	? (Object.keys(platforms) as (keyof typeof platforms)[])
+			.filter((key) => track.links[key])
+			.map((key) => ({
+				...platforms[key],
+				url: track.links[key]?.url ?? '',
+				title: `在${platforms[key].label}打开 · 实际播放以平台为准`,
+			}))
+	: [];
+const artistLinks = artist
+	? artistAccounts(artist).map((account) => ({
+			...platforms[account.platform],
+			url: account.url,
+			title: `在${platforms[account.platform].label}打开 · ${account.name}`,
+		}))
+	: [];
+const links = track ? trackLinks : artistLinks;
+const name = track?.name ?? artist?.name ?? '';
+---
+
+<div class:list={['music-platforms', { 'is-compact': compact }]}>
+	{links.map((platform) => (
+		<a href={platform.url} target="_blank" rel="noopener noreferrer" aria-label={track ? `在${platform.label}打开《${name}》（新窗口）` : `在${platform.label}打开音乐人 ${name}（新窗口）`} title={platform.title}>
+			<Icon name={platform.icon} aria-hidden="true" is:inline />
+		</a>
+	))}
+	{links.length === 0 && <span class="music-muted">{compact ? '—' : '尚未添加平台链接'}</span>}
+</div>

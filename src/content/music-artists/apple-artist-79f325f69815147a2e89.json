@@ -1,0 +1,28 @@
+{
+	"id": "apple-artist-79f325f69815147a2e89",
+	"name": "ちゃんみな",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-11-30T16:08:30.389Z",
+	"updatedAt": "2026-11-30T16:08:30.389Z",
+	"source": {
+		"platform": "apple",
+		"id": "1104839687",
+		"url": "https://music.apple.com/jp/artist/1104839687",
+		"importedAt": "2026-11-30T16:08:30.389Z"
+	},
+	"aliases": [],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "1104839687",
+			"url": "https://music.apple.com/jp/artist/1104839687",
+			"importedAt": "2026-11-30T16:08:30.389Z",
+			"name": "ちゃんみな"
+		}
+	]
+}

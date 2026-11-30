@@ -1,0 +1,49 @@
+---
+import MusicLayout from '~/layouts/MusicLayout.astro';
+import { musicIssueUrl, musicRepository } from '~/lib/music/config';
+
+const localMode = import.meta.env.DEV;
+---
+
+<MusicLayout title="维护音乐收藏 · BETMUL" description="在电脑或手机上可视化编排歌单、添加曲目和关联音乐人。">
+	<nav class="music-breadcrumb" aria-label="面包屑"><a href="/music">Music</a><span>/</span><span>维护收藏</span></nav>
+	<section class="music-console" data-music-console data-local={String(localMode)} data-repository={musicRepository}>
+		<header class="console-head">
+			<div>
+				<p class="music-eyebrow">{localMode ? 'CONTROL ROOM / LOCAL WRITE' : 'CONTROL ROOM / YOUR COLLECTION'}</p>
+				<h1>整理你的收藏。</h1>
+				<p>{localMode ? '本地开发模式：保存会直接写入 src/content/music-*，不会创建 GitHub Issue。打开页面时请确认地址是本机开发服务器。' : '选歌、排序、建歌单、补充音乐人。保存时生成一条已填好的 GitHub 请求，提交后由 Actions 校验并写入，不需要记 ID 或手写 JSON。'}</p>
+			</div>
+			<a class="console-back" href="/music">← 返回收藏</a>
+		</header>
+		<nav class="console-tabs" aria-label="管理分类" role="tablist" data-console-tabs>
+			<button type="button" role="tab" aria-controls="console-body" data-tab="playlists" aria-selected="true">歌单</button>
+			<button type="button" role="tab" aria-controls="console-body" data-tab="tracks" aria-selected="false">曲目</button>
+			<button type="button" role="tab" aria-controls="console-body" data-tab="artists" aria-selected="false">音乐人</button>
+			<button type="button" role="tab" aria-controls="console-body" data-tab="import" aria-selected="false">导入</button>
+		</nav>
+		<div class="console-body" id="console-body" role="tabpanel" data-console-body><p class="console-loading">正在读取收藏…</p></div>
+		<section class="console-request" data-console-request hidden>
+			<div class="console-request-head"><div><p class="music-eyebrow">GITHUB REQUEST</p><h2 data-request-title>请求已生成</h2></div><button type="button" data-action="close-request" aria-label="关闭请求面板">×</button></div>
+			<p data-request-summary></p>
+			<p class="console-request-note">点击下面的按钮，在 GitHub 打开已填好的表单，再点一次 <strong>Submit new issue</strong> 即可。Actions 完成后通常会自动关闭 Issue 并发布网站。若手机上的 GitHub App 没有带上预填内容，请复制 JSON 后粘贴到“控制请求”。提交后等 Pages 发布完成，刷新本页即可看到新数据。</p>
+			<div class="console-request-actions"><a data-request-open target="_blank" rel="noopener noreferrer">打开 GitHub 提交 ↗</a><button type="button" data-action="copy-request">复制请求 JSON</button></div>
+			<p class="console-request-warning" data-request-warning hidden>请求较长，无法安全地放进链接。请复制上面的 JSON，打开表单后粘贴到“控制请求”一栏。</p>
+			<details><summary>查看请求内容</summary><pre data-request-json></pre></details>
+		</section>
+		<div class="console-toast" data-console-toast hidden role="status"></div>
+		<dialog class="console-dialog" data-console-dialog></dialog>
+	</section>
+
+	<section class="music-guide console-fallback">
+		<h2>也可以直接使用 GitHub 表单</h2>
+		<p>控制台不可用时，仍可使用原始表单。条目 ID 可在音乐详情页底部找到。</p>
+		<div class="music-guide-actions"><a href={musicIssueUrl('music-import.yml')} target="_blank" rel="noopener noreferrer">导入平台链接 ↗</a><a href={musicIssueUrl('music-manage.yml')} target="_blank" rel="noopener noreferrer">高级维护表单 ↗</a></div>
+		<noscript><p class="console-loading">控制台需要 JavaScript。你仍然可以使用上面的 GitHub 表单完成全部操作。</p></noscript>
+	</section>
+	<a class="music-back-link" href="/music">← 返回音乐收藏</a>
+</MusicLayout>
+
+<script>
+	import '~/scripts/music-console';
+</script>
