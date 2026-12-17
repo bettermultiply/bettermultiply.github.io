@@ -4,7 +4,6 @@ import { Icon } from 'astro-icon/components';
 import { musicCoverUrl, musicIssueUrl } from '~/lib/music/config';
 import { sortedMusicCards } from '~/lib/music/library';
 import { type MusicLibrary, musicKinds, musicLabels } from '~/lib/music/schema';
-import Detail from './Detail.astro';
 
 interface Props {
 	library: MusicLibrary;
@@ -54,7 +53,6 @@ const countByKind = (
 					</div>
 					<div class="music-card-caption"><h2>{card.entity.name}</h2><p data-music-card-subtitle>{card.subtitle}</p></div>
 				</a>
-				<template data-music-template><Detail kind={card.kind} entity={card.entity} library={library} inline /></template>
 			</article>
 		))}
 	</div>
