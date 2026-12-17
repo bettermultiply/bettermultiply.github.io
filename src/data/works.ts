@@ -43,6 +43,40 @@ export const statusLabel: Record<WorkStatus, string> = {
 
 export const worksEntries: WorkEntry[] = [
 	{
+		title: 'PEAK',
+		shortTitle: 'PEAK',
+		medium: 'game',
+		status: 'active',
+		progress: '最近在玩',
+		updatedAt: '2026-12-17',
+		year: 2025,
+		note: '需要细致合作的登山探险游戏，单人或联机攀登神秘岛屿高峰。',
+		cover: '/covers/game-3527290.jpg',
+		coverPosition: '50% 50%',
+		accent: {
+			from: '#d2e2ec',
+			to: '#5e8aa3',
+			glow: 'rgba(94, 138, 163, 0.17)',
+		},
+	},
+	{
+		title: '酒鬼女神的酒诡',
+		shortTitle: '酒鬼女神',
+		medium: 'game',
+		status: 'active',
+		progress: '最近在玩',
+		updatedAt: '2026-12-17',
+		year: 2026,
+		note: '与恶魔展开的俄罗斯轮盘赌式豪饮生存战。',
+		cover: '/covers/game-4150720.jpg',
+		coverPosition: '50% 50%',
+		accent: {
+			from: '#e8cfd7',
+			to: '#9a546b',
+			glow: 'rgba(154, 84, 107, 0.18)',
+		},
+	},
+	{
 		title: '山剧',
 		shortTitle: '山剧',
 		medium: 'manga',
@@ -320,6 +354,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '看到第 22 / 28 集',
 		updatedAt: '2026-03-23',
 		note: '慢节奏、长余韵，适合反复回想。',
+		cover: '/covers/anime-400602.jpg',
+		coverPosition: '50% 20%',
 		accent: {
 			from: '#d7d8cf',
 			to: '#7f8b83',
@@ -333,6 +369,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '24 / 24 集',
 		updatedAt: '2026-03-16',
 		note: '设定和食物脑洞都很完整。',
+		cover: '/covers/anime-395378.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#e0cfb6',
 			to: '#8f6d4a',
