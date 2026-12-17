@@ -514,7 +514,7 @@ test('可以删除音乐人和曲目并清理关联', async () => {
 });
 
 test('删除条目后写入会移除对应文件', async () => {
-	const root = await mkdtemp(join(tmpdir(), 'music-delete-test-'));
+	const root = await mkdtemp(path.join(tmpdir(), 'music-delete-test-'));
 	roots.push(root);
 	const library = await fixture();
 	await writeLibrary(root, library);
@@ -613,7 +613,7 @@ test('数据校验拒绝悬空引用和重复来源', async () => {
 });
 
 test('存储往返、dry-run 和重新导入预览都不覆盖数据', async () => {
-	const root = await mkdtemp(join(tmpdir(), 'music-test-'));
+	const root = await mkdtemp(path.join(tmpdir(), 'music-test-'));
 	roots.push(root);
 	const library = await fixture();
 	await writeLibrary(root, library);
