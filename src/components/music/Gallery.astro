@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
-import { musicIssueUrl } from '~/lib/music/config';
+import { musicCoverUrl, musicIssueUrl } from '~/lib/music/config';
 import { sortedMusicCards } from '~/lib/music/library';
 import { type MusicLibrary, musicKinds, musicLabels } from '~/lib/music/schema';
 import Detail from './Detail.astro';
@@ -47,7 +47,7 @@ const countByKind = (
 			<article class="music-card" data-music-card data-size={card.size} data-span={card.span} data-key={`${card.kind}-${card.entity.id}`} data-kind={card.kind} data-name={card.entity.name} data-wall={String(card.inWall)} data-grid={String(card.inGrid)} data-wall-subtitle={card.subtitle} data-grid-subtitle={card.gridSubtitle} data-search={card.searchTerms.join(' ').toLocaleLowerCase()} data-updated={card.sortUpdatedAt} data-featured={String(card.entity.featured)} data-rank={index} style={`--entry-accent: ${card.entity.accent}`} hidden={!card.inWall}>
 				<a href={card.href} class="music-card-link" data-music-open data-astro-prefetch="false">
 					<div class="music-card-art">
-						{card.cover ? <Image src={card.cover} alt="" loading={index < 6 ? 'eager' : 'lazy'} width={800} height={800} referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{card.entity.name.slice(0, 2)}</span><small>{musicLabels[card.kind]}</small></div>}
+						{card.cover ? <Image src={musicCoverUrl(card.cover, 480)} alt="" loading={index < 4 ? 'eager' : 'lazy'} width={480} height={480} referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{card.entity.name.slice(0, 2)}</span><small>{musicLabels[card.kind]}</small></div>}
 						<span class="music-card-type">{'mediaType' in card.entity && card.entity.mediaType === 'video' ? '视频' : musicLabels[card.kind]}</span>
 						<span class="music-card-arrow" aria-hidden="true">↗</span>
 						{card.entity.featured && <span class="music-card-featured" title="精选" aria-label="精选">✳</span>}

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
-import { musicHref, musicIssueUrl } from '~/lib/music/config';
+import { musicCoverUrl, musicHref, musicIssueUrl } from '~/lib/music/config';
 import {
 	artistNames,
 	formatDuration,
@@ -73,7 +73,7 @@ const sourceLabel = entity.source
 
 <article class:list={['music-detail', { 'music-detail-inline': inline }]} style={`--entry-accent: ${entity.accent}`}>
 	<div class="music-detail-art">
-		{entity.cover ? <Image src={entity.cover} alt={`${entity.name}封面`} width={640} height={640} loading="lazy" referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{entity.name.slice(0, 2)}</span><small>{musicLabels[kind]}</small></div>}
+		{entity.cover ? <Image src={musicCoverUrl(entity.cover, 640)} alt={`${entity.name}封面`} width={640} height={640} loading="lazy" referrerpolicy="no-referrer" /> : <div class="music-cover-fallback"><span>{entity.name.slice(0, 2)}</span><small>{musicLabels[kind]}</small></div>}
 		<p class="music-detail-caption">{musicLabels[kind]} / 个人收藏</p>
 	</div>
 	<div class="music-detail-content">
