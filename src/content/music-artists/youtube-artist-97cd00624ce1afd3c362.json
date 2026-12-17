@@ -1,0 +1,28 @@
+{
+	"id": "youtube-artist-97cd00624ce1afd3c362",
+	"name": "Aiobahn +81",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#747b68",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-17T17:05:00.000Z",
+	"updatedAt": "2026-12-17T17:05:00.000Z",
+	"source": {
+		"platform": "youtube",
+		"id": "UCU2P3WIPJ7TddZYDZ6SA9tA",
+		"url": "https://www.youtube.com/channel/UCU2P3WIPJ7TddZYDZ6SA9tA",
+		"importedAt": "2026-12-17T17:05:00.000Z"
+	},
+	"aliases": [],
+	"accounts": [
+		{
+			"platform": "youtube",
+			"id": "UCU2P3WIPJ7TddZYDZ6SA9tA",
+			"url": "https://www.youtube.com/channel/UCU2P3WIPJ7TddZYDZ6SA9tA",
+			"importedAt": "2026-12-17T17:05:00.000Z",
+			"name": "Aiobahn +81"
+		}
+	]
+}

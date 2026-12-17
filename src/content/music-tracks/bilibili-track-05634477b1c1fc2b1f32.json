@@ -1,0 +1,32 @@
+{
+	"id": "bilibili-track-05634477b1c1fc2b1f32",
+	"name": "与天齐",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://i1.hdslb.com/bfs/storyff/_00000dg2f579aon2r2nuozhk6xwlupb_firsti.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-17T17:05:00.000Z",
+	"updatedAt": "2026-12-17T17:05:00.000Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV17jC7zqEi3:44354240530",
+		"url": "https://www.bilibili.com/video/BV17jC7zqEi3/?p=1",
+		"importedAt": "2026-12-17T17:05:00.000Z"
+	},
+	"mediaType": "video",
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc",
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 147000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV17jC7zqEi3/?p=1",
+			"origin": "source"
+		}
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"id": "spotify-track-c3dae386ea3c87dcd72f",
+	"name": "DEMON'S SHOT",
+	"description": "PUKEY GODDESS SHOT TRICK 主题曲（Aiobahn +81 feat. DEMONDICE）。",
+	"note": "",
+	"tags": [],
+	"cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c8d8feede5ffba269d6386c0",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-17T17:05:00.000Z",
+	"updatedAt": "2026-12-17T17:05:00.000Z",
+	"source": {
+		"platform": "spotify",
+		"id": "6NDdZaUIXJfto2riSCDQcQ",
+		"url": "https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ",
+		"importedAt": "2026-12-17T17:05:00.000Z"
+	},
+	"artistIds": [
+		"youtube-artist-97cd00624ce1afd3c362",
+		"artist-demondice"
+	],
+	"durationMs": 262000,
+	"metadataStatus": "complete",
+	"links": {
+		"spotify": {
+			"url": "https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ",
+			"origin": "source"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=hmzlgMhbefo",
+			"origin": "manual"
+		}
+	}
+}

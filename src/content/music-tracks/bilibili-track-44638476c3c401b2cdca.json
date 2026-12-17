@@ -1,0 +1,32 @@
+{
+	"id": "bilibili-track-44638476c3c401b2cdca",
+	"name": "「神说」“恶鬼拜佛，世间罪与爱同歌”",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://i1.hdslb.com/bfs/archive/62f65d144a66f5a5614b32df0718e6dbf47269e7.jpg",
+	"accent": "#747b68",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-17T17:05:00.000Z",
+	"updatedAt": "2026-12-17T17:05:00.000Z",
+	"source": {
+		"platform": "bilibili",
+		"id": "BV13BWX6hEic:43539893417",
+		"url": "https://www.bilibili.com/video/BV13BWX6hEic/?p=1",
+		"importedAt": "2026-12-17T17:05:00.000Z"
+	},
+	"mediaType": "video",
+	"artistIds": [
+		"bilibili-artist-84b84c4f1d8247cb51fc",
+		"bilibili-artist-9b5eee88387854af7801"
+	],
+	"durationMs": 234000,
+	"metadataStatus": "complete",
+	"links": {
+		"bilibili": {
+			"url": "https://www.bilibili.com/video/BV13BWX6hEic/?p=1",
+			"origin": "source"
+		}
+	}
+}
