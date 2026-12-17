@@ -20,15 +20,16 @@ const navs = [
 		{
 			navs.map((nav) => (
 				<li>
-					<button
-						type="button"
-						class="text-neutral-700 opacity-75 aria-pressed:opacity-100 hover:opacity-100 dark:text-neutral-50"
-						aria-pressed={currentNav === nav.name ? 'true' : 'false'}
+					<a
+						href={nav.href}
+						data-astro-prefetch="viewport"
+						class="inline-block text-neutral-700 opacity-75 aria-[current=page]:opacity-100 hover:opacity-100 dark:text-neutral-50"
+						aria-current={currentNav === nav.name ? 'page' : undefined}
 						aria-label={`Navigate to ${nav.name}`}
 						data-nav={nav.name}
 					>
-						<a href={nav.href}>{nav.name}</a>
-					</button>
+						{nav.name}
+					</a>
 				</li>
 			))
 		}

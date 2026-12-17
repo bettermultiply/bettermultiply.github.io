@@ -5,7 +5,6 @@ import Comments from '~/components/Comments.astro';
 import { Hide, type HideElements } from '~/config';
 import type { PostHideElements } from '~/content/config';
 import ScaffoldLayout from './ScaffoldLayout.astro';
-import 'katex/dist/katex.css';
 
 type Props = CollectionEntry<'posts'>['data'] & {
 	currentNav?: string;

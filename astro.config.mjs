@@ -162,7 +162,8 @@ export default defineConfig({
 		}),
 	],
 	prefetch: {
-		defaultStrategy: 'tap',
+		prefetchAll: true,
+		defaultStrategy: 'hover',
 	},
 	vite: {
 		plugins: [localMusicWriter()],

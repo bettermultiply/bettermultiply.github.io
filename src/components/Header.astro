@@ -77,7 +77,6 @@ for (const platform in Socials) {
 	{
 		!Hide.includes('logo') ? (
 			<a
-				transition:persist
 				href="/"
 				aria-label="go to index"
 				class={customLogo ? '' : 'w-[4.5rem] text-4xl'}
@@ -93,7 +92,6 @@ for (const platform in Socials) {
 		)
 	}
 	<button
-		transition:persist
 		id="menu-btn"
 		class="justify-self-end lg:hidden"
 		title="open menu"
@@ -115,7 +113,7 @@ for (const platform in Socials) {
 			}
 			{!Hide.includes('themeToggler') && <ThemeToggler />}
 		</div>
-		<Fragment transition:persist>
+		<Fragment>
 			{!Hide.includes('siteDescription') && <div>{SiteDescription}</div>}
 			{
 				socials.length > 0 && (
