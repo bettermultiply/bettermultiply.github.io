@@ -2856,8 +2856,13 @@ function filterRows(
 	if (empty) empty.hidden = visible > 0;
 }
 
-const root = document.querySelector<HTMLElement>('[data-music-console]');
-if (root && root.dataset.consoleReady !== 'true') {
-	root.dataset.consoleReady = 'true';
-	new MusicConsole(root);
+function initMusicConsole() {
+	const root = document.querySelector<HTMLElement>('[data-music-console]');
+	if (root && root.dataset.consoleReady !== 'true') {
+		root.dataset.consoleReady = 'true';
+		new MusicConsole(root);
+	}
 }
+
+initMusicConsole();
+document.addEventListener('astro:page-load', initMusicConsole);

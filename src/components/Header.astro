@@ -99,7 +99,7 @@ for (const platform in Socials) {
 		title="open menu"
 		aria-label="open menu"
 		aria-expanded="false"
-		aria-controls="menu-items"
+		aria-controls="menu"
 	>
 		<Icon name="ri:menu-fill" class="size-8" />
 	</button>
@@ -137,18 +137,32 @@ for (const platform in Socials) {
 </header>
 
 <script>
-	const toggleMenu = (document: Document) => {
-		if (window.matchMedia('(min-width: 1024px)').matches) {
+	const bindMenuButton = () => {
+		const btn = document.getElementById('menu-btn');
+		if (!btn || btn.dataset.menuBound === 'true') {
 			return;
 		}
-		const btn = document.getElementById('menu-btn');
-		btn?.addEventListener('click', () => {
-			const menuExpanded = btn.getAttribute('aria-expanded') === 'true';
-			btn.setAttribute('aria-expanded', menuExpanded ? 'false' : 'true');
-			btn.setAttribute('aria-label', menuExpanded ? 'close menu' : 'open menu');
-			document.getElementById('menu')?.classList.toggle('hidden');
+		btn.dataset.menuBound = 'true';
+		btn.addEventListener('click', () => {
+			const menu = document.getElementById('menu');
+			if (!menu) {
+				return;
+			}
+			const nextExpanded = btn.getAttribute('aria-expanded') !== 'true';
+			btn.setAttribute('aria-expanded', nextExpanded ? 'true' : 'false');
+			btn.setAttribute('aria-label', nextExpanded ? 'close menu' : 'open menu');
+			menu.classList.toggle('hidden', !nextExpanded);
+			menu.classList.toggle('flex', nextExpanded);
 		});
 	};
-	toggleMenu(document);
-	document.addEventListener('astro:before-swap', (e) => toggleMenu(e.newDocument));
+	const resetMenuState = () => {
+		const btn = document.getElementById('menu-btn');
+		btn?.setAttribute('aria-expanded', 'false');
+		btn?.setAttribute('aria-label', 'open menu');
+	};
+	bindMenuButton();
+	document.addEventListener('astro:after-swap', () => {
+		bindMenuButton();
+		resetMenuState();
+	});
 </script>

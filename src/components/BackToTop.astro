@@ -24,25 +24,32 @@ import { Icon } from 'astro-icon/components';
 </button>
 
 <script>
-	const backToTop = (document: Document) => {
-		if (!window.matchMedia('(min-width: 1024px)').matches) {
-			return;
-		}
+	let scrollBound = false;
+	const updateVisibility = () => {
 		const btn = document.getElementById('back-to-top');
 		if (!btn) {
 			return;
 		}
-		btn.addEventListener('click', () =>
-			document.documentElement.scrollTo({ top: 0, behavior: 'smooth' })
-		);
-		document.addEventListener('scroll', () => {
-			if (document.documentElement.scrollTop >= 20) {
-				btn.classList.replace('hidden', 'flex');
-			} else {
-				btn.classList.replace('flex', 'hidden');
-			}
-		});
+		const isDesktop = window.matchMedia('(min-width: 1024px)').matches;
+		const show = isDesktop && document.documentElement.scrollTop >= 20;
+		btn.classList.toggle('flex', show);
+		btn.classList.toggle('hidden', !show);
 	};
-	backToTop(document);
-	document.addEventListener('astro:before-swap', (e) => backToTop(e.newDocument));
+	const bindBackToTop = () => {
+		const btn = document.getElementById('back-to-top');
+		if (btn && btn.dataset.bttBound !== 'true') {
+			btn.dataset.bttBound = 'true';
+			btn.addEventListener('click', () =>
+				document.documentElement.scrollTo({ top: 0, behavior: 'smooth' }),
+			);
+		}
+		if (!scrollBound) {
+			scrollBound = true;
+			document.addEventListener('scroll', updateVisibility, { passive: true });
+			window.addEventListener('resize', updateVisibility, { passive: true });
+		}
+		updateVisibility();
+	};
+	bindBackToTop();
+	document.addEventListener('astro:after-swap', bindBackToTop);
 </script>

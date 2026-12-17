@@ -58,10 +58,12 @@
 	// make addComments rerun after view transitions
 	document.addEventListener('astro:after-swap', () => addComments(document));
 
+	const syncOsTheme = () => {
+		if (theme.get() === 'os-default') {
+			sendMessage({ setConfig: { theme: giscusTheme('os-default') } });
+		}
+	};
 	window
 		.matchMedia('(prefers-color-scheme: dark)')
-		.addEventListener('change', (e) => e.matches && addComments(document));
-	window
-		.matchMedia('(prefers-color-scheme: light)')
-		.addEventListener('change', (e) => e.matches && addComments(document));
+		.addEventListener('change', syncOsTheme);
 </script>

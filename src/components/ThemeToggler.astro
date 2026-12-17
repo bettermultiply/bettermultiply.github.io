@@ -43,8 +43,12 @@ const themes = [
 			.querySelector(`.theme-toggler[data-theme="${initialTheme}"]`)
 			?.setAttribute('aria-pressed', 'true');
 
-		const themeTogglers = document.querySelectorAll('.theme-toggler');
+		const themeTogglers = document.querySelectorAll<HTMLButtonElement>('.theme-toggler');
 		themeTogglers.forEach((button) => {
+			if (button.dataset.themeBound === 'true') {
+				return;
+			}
+			button.dataset.themeBound = 'true';
 			button.addEventListener('click', () => {
 				const newTheme = button.getAttribute('data-theme')!;
 				theme.set(newTheme);
