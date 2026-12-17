@@ -11,7 +11,7 @@ export const PageSize = 15;
 // socialPlatform => userName
 // check components/Header.astro socialConfig for more info
 export const Socials: Record<string, Record<string, string>> = {
-	mail: { url: 'bettermultiply@gmail.com' },
+	mail: { url: 'mailto:bettermultiply@gmail.com' },
 	github: { url: 'https://github.com/bettermultiply' },
 	// x: { url: 'https://x.com/bettermultiply' },
 	rss: { url: '/rss.xml' },
@@ -21,6 +21,7 @@ export const Socials: Record<string, Record<string, string>> = {
 // data-theme is auto changed between noborder_light / noborder_gray
 export const GiscusConfig: Record<string, string> = {
 	'data-repo': 'bettermultiply/bettermultiply.github.io',
+	// TODO: 请前往 https://giscus.app 为 bettermultiply/bettermultiply.github.io 重新生成 data-repo-id 和 data-category-id
 	'data-repo-id': 'R_kgDOLgobXQ',
 	'data-category': 'Announcements',
 	'data-category-id': 'DIC_kwDOLgobXc4Cd_N6',

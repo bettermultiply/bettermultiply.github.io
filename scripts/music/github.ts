@@ -91,7 +91,7 @@ async function main() {
 				);
 				git('commit', '-m', `music: ${request.operation} ${result.entityId}`);
 				// Never force-push. A concurrent human update fails safely and can be retried.
-				git('push', 'origin', 'HEAD:main');
+				git('push', 'origin', 'HEAD:master');
 				commit = git('rev-parse', 'HEAD');
 				committed = true;
 			}
@@ -101,7 +101,7 @@ async function main() {
 		if (!result.dryRun) {
 			try {
 				await api('/actions/workflows/pages.yaml/dispatches', 'POST', {
-					ref: 'main',
+					ref: 'master',
 				});
 				deployment = '已请求构建发布，网站更新需等待 Pages 工作流完成。';
 			} catch {

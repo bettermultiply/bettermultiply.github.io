@@ -1,5 +1,5 @@
 ---
-slug: Introduction to PostCSS
+slug: introduction-to-postcss
 title: 初识 PostCSS
 description: 在读别人博客时遇到了 PostCSS 没有看的很明白，遂查，为自己补充一点概念
 date: 2025-03-24T00:30:00+08:00
@@ -14,7 +14,7 @@ PostCSS 是一个用于转换 CSS 的框架，通过在框架内嵌入 JavaScrip
 
 先来解决第一个问题，下图展示了 PostCSS 的工作流，可以看到，所有插件都是线性地排列，轮流处理解析 CSS 文本得到的中间形式，在插件完成输出后再将中间形式转化为 CSS 文本。
 
-[PostCSS Workflow](../attachments/PostCSS/PostCSS-Workflow.png)
+![PostCSS Workflow](../attachments/PostCSS/PostCSS-Workflow.png)
 
 第二个问题中所谓的「转换」其实可以视作「变更」。更具体来说，是对 CSS 进行一系列的修改，使之更符合开发者预期。这也是 PostCSS 的开发初衷（我瞎猜的，别信），希望提供一个便利的框架，方便开发者编写插件完成它们希望对 CSS 代码进行的修改，以此减少开发者在编写代码时所做的“体力活”，也减少一些规则可识别的错误，让代码变得更加强大。例如：AutoPrefixer 就是一个方便的为 CSS 添加前缀的插件。
 
