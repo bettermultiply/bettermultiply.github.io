@@ -1,3 +1,5 @@
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { expect, test } from 'bun:test';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { emptyLibrary } from '../../src/lib/music/schema';
@@ -384,7 +386,7 @@ test('凭据错误与限流给出明确错误，限流后重试', async () => {
 });
 
 test('统一入口识别 Spotify 并保持 dry-run 不写入', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-spotify-test-');
+	const root = await mkdtemp(join(tmpdir(), 'music-spotify-test-'));
 	try {
 		const client = new SpotifyClient(
 			credentials,

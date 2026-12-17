@@ -1,3 +1,5 @@
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { expect, test } from 'bun:test';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { emptyLibrary, validateLibrary } from '../../src/lib/music/schema';
@@ -298,7 +300,7 @@ test('新导入表单与旧网易云表单兼容', () => {
 });
 
 test('统一入口 QQ/Bilibili dry-run 不写入，QQ 预览不覆盖快照', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-platform-test-');
+	const root = await mkdtemp(join(tmpdir(), 'music-platform-test-'));
 	try {
 		await runRequest(
 			root,
@@ -352,7 +354,7 @@ test('统一入口 QQ/Bilibili dry-run 不写入，QQ 预览不覆盖快照', as
 });
 
 test('批量链接自动建歌单、保留输入顺序，重复请求不复制条目', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-batch-test-');
+	const root = await mkdtemp(join(tmpdir(), 'music-batch-test-'));
 	try {
 		const request = {
 			operation: 'import-batch' as const,
@@ -385,7 +387,7 @@ test('批量链接自动建歌单、保留输入顺序，重复请求不复制�
 });
 
 test('批量中途失败不保存前面的成功条目或新建歌单', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-batch-fail-');
+	const root = await mkdtemp(join(tmpdir(), 'music-batch-fail-'));
 	try {
 		await rejected(
 			runRequest(

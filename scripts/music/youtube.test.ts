@@ -1,3 +1,5 @@
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { expect, test } from 'bun:test';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { emptyLibrary } from '../../src/lib/music/schema';
@@ -136,7 +138,7 @@ test('不可公开访问的视频给出明确错误', async () => {
 });
 
 test('统一入口识别 YouTube 并保持 dry-run 不写入', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-youtube-test-');
+	const root = await mkdtemp(join(tmpdir(), 'music-youtube-test-'));
 	try {
 		const client = new YouTubeClient(undefined, oembedClient());
 		const result = await runRequest(

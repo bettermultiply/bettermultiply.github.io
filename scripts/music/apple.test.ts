@@ -1,3 +1,5 @@
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { expect, test } from 'bun:test';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { emptyLibrary } from '../../src/lib/music/schema';
@@ -258,7 +260,7 @@ test('空结果与不完整专辑明确失败，不写入快照', async () => {
 });
 
 test('统一入口识别 Apple Music 并保持 dry-run 不写入', async () => {
-	const root = await mkdtemp('/tmp/opencode/music-apple-test-');
+	const root = await mkdtemp(join(tmpdir(), 'music-apple-test-'));
 	try {
 		const client = new AppleClient(
 			router(() => [trackResult()]),
