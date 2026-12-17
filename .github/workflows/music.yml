@@ -35,14 +35,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: master
           fetch-depth: 1
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: '1.2.4'
       - run: bun install --no-save
-      - name: Run offline tests
-        run: bun run test:music
       - name: Read, validate and process the request
         run: bun scripts/music/github.ts
         env:

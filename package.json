@@ -25,7 +25,6 @@
 		"build": "astro check && astro build",
 		"music:add": "bun scripts/music/cli.ts",
 		"music:validate": "bun scripts/music/cli.ts --validate",
-		"test:music": "true",
 		"preview": "astro preview",
 		"preview:wrangler": "wrangler pages dev ./dist",
 		"astro": "astro",
