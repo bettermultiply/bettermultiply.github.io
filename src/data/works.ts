@@ -50,6 +50,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '峰浪了创作的悬疑恐怖漫画（《山劇》 / Haunted Peak）。',
+		cover: '/covers/manga-637663.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#cfd4cd',
 			to: '#596b62',
@@ -64,6 +66,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '松田舞创作的校园日常漫画（《放課後帰宅びより》）。',
+		cover: '/covers/manga-446185.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#f2dccb',
 			to: '#c4866b',
@@ -78,6 +82,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '荒井小豆原作、ジアナズ作画的魔幻搞笑漫画（《異世界ありがとう》）。',
+		cover: '/covers/manga-362650.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#e3e4be',
 			to: '#8d9b58',
@@ -92,6 +98,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '晴川心太创作的校园恋爱喜剧（《百瀬アキラの初恋破綻中。》）。',
+		cover: '/covers/manga-506840.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#e4d6ee',
 			to: '#8e73a8',
@@ -106,6 +114,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '葵せきな原作、つづら涼作画的青春恋爱漫画（《ぼくの好きな人が好きな人》）。',
+		cover: '/covers/manga-407623.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#f4d5df',
 			to: '#c2748f',
@@ -120,6 +130,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '奇幻网游冒险漫画（《シャングリラ・フロンティア》）。',
+		cover: '/covers/manga-311289.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#d0e2ee',
 			to: '#5b83a3',
@@ -134,6 +146,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '小林有吾创作的青训足球题材运动漫画（《アオアシ》）。',
+		cover: '/covers/manga-212189.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#cde0f0',
 			to: '#4c7ba6',
@@ -148,6 +162,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '青春日常漫画（《ふたりバス》）。',
+		cover: '/covers/manga-599997.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#d7e3d8',
 			to: '#71917a',
@@ -162,6 +178,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '校园纯爱漫画（《薫る花は凛と咲く》）。',
+		cover: '/covers/manga-355555.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#efe2e7',
 			to: '#a97f90',
@@ -176,6 +194,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '恋爱喜剧漫画（《クソ女に幸あれ》）。',
+		cover: '/covers/manga-457692.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#efe5c8',
 			to: '#b4985a',
@@ -190,6 +210,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '伊藤京介创作的校园喜剧漫画（《となりの黒川さん》）。',
+		cover: '/covers/manga-506124.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#dfd9d6',
 			to: '#7c716c',
@@ -204,6 +226,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '井上坚二原作、吉冈公威作画的校园搞笑漫画（《ぐらんぶる》）。',
+		cover: '/covers/manga-118165.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#c8e4ef',
 			to: '#4d92b0',
@@ -218,6 +242,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '吉冈公威创作的恋爱喜剧漫画（《てんぷる》）。',
+		cover: '/covers/manga-262157.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#eedcc6',
 			to: '#b58356',
@@ -232,6 +258,8 @@ export const worksEntries: WorkEntry[] = [
 		progress: '最近在追',
 		updatedAt: '2026-12-17',
 		note: '职场日常恋爱喜剧（《のあ先輩はともだち。》）。',
+		cover: '/covers/manga-443107.jpg',
+		coverPosition: '50% 25%',
 		accent: {
 			from: '#f0d8cf',
 			to: '#ba7e6c',
