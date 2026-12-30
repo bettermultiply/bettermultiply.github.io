@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-1299856714",
+	"name": "The Greatest Showman (Original Motion Picture Soundtrack)",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/63/54/a6635418-7d49-b237-d1c9-ba85fa57dbc6/075679886613.jpg/1000x1000bb.jpg",
+	"accent": "#9b3c46",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1299856714",
+		"url": "https://music.apple.com/us/album/the-greatest-showman-original-motion-picture-soundtrack/1299856714",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-268060762"],
+	"releaseDate": "2017-10-27",
+	"trackIds": ["apple-track-1299856916"],
+	"complete": false
+}

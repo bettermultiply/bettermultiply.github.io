@@ -1,0 +1,42 @@
+{
+	"id": "apple-artist-1723012051",
+	"name": "ふみの",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#59738c",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1723012051",
+		"url": "https://music.apple.com/jp/artist/%E3%81%B5%E3%81%BF%E3%81%AE/1723012051",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["FUMINO"],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "1723012051",
+			"url": "https://music.apple.com/jp/artist/%E3%81%B5%E3%81%BF%E3%81%AE/1723012051",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "ふみの"
+		},
+		{
+			"platform": "spotify",
+			"id": "5aCs1cmbReUSJ4K9SuOYCx",
+			"url": "https://open.spotify.com/artist/5aCs1cmbReUSJ4K9SuOYCx",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "FUMINO"
+		},
+		{
+			"platform": "netease",
+			"id": "122413582",
+			"url": "https://music.163.com/artist?id=122413582",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "ふみの"
+		}
+	]
+}

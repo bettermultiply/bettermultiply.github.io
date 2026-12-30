@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-1889735427",
+	"name": "許婚っきゅん - Single",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/df/67/6fdf6783-678f-9396-a577-5ab4a91f8c7f/TFDS-01101WW.jpg/1000x1000bb.jpg",
+	"accent": "#c84b61",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1889735427",
+		"url": "https://music.apple.com/jp/album/%E8%A8%B1%E5%A9%9A%E3%81%A3%E3%81%8D%E3%82%85%E3%82%93/1889735427",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1529999013"],
+	"releaseDate": "2024-10-09",
+	"trackIds": ["apple-track-1889735428"],
+	"complete": false
+}

@@ -1,0 +1,35 @@
+{
+	"id": "apple-artist-268060762",
+	"name": "Keala Settle & The Greatest Showman Ensemble",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#9b3c46",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "268060762",
+		"url": "https://music.apple.com/us/artist/keala-settle/268060762",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["Keala Settle"],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "268060762",
+			"url": "https://music.apple.com/us/artist/keala-settle/268060762",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "Keala Settle"
+		},
+		{
+			"platform": "netease",
+			"id": "13157135",
+			"url": "https://music.163.com/artist?id=13157135",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "Keala Settle"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-1839185422",
+	"name": "パンダガール - Single",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/ef/cd/d3efcd83-6bd8-130b-19bf-03f03d5c4a5a/5021732981332.jpg/1000x1000bb.jpg",
+	"accent": "#5f7464",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1839185422",
+		"url": "https://music.apple.com/jp/album/pandagirl-single/1839185422",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1531898758"],
+	"releaseDate": "2025-10-08",
+	"trackIds": ["apple-track-1839185702"],
+	"complete": false
+}

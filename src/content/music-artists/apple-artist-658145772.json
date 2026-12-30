@@ -1,0 +1,42 @@
+{
+	"id": "apple-artist-658145772",
+	"name": "水曜日のカンパネラ",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#c05640",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "658145772",
+		"url": "https://music.apple.com/jp/artist/%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%AE%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8D%E3%83%A9/658145772",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["WEDNESDAY CAMPANELLA"],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "658145772",
+			"url": "https://music.apple.com/jp/artist/%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%AE%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8D%E3%83%A9/658145772",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "水曜日のカンパネラ"
+		},
+		{
+			"platform": "spotify",
+			"id": "0bp9CvkjQYhUJvWRHjFRWI",
+			"url": "https://open.spotify.com/artist/0bp9CvkjQYhUJvWRHjFRWI",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "WEDNESDAY CAMPANELLA"
+		},
+		{
+			"platform": "netease",
+			"id": "958003",
+			"url": "https://music.163.com/artist?id=958003",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "水曜日のカンパネラ"
+		}
+	]
+}

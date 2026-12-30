@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-6817307142",
+	"name": "かわいくない - Single",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/f2/2877f2ed-b67d-8710-66f0-4db2fde5a0a8/26UM1IM18384.rgb.jpg/1000x1000bb.jpg",
+	"accent": "#b06a7c",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "6817307142",
+		"url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%AA%E3%81%84/6817307142",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1572481482"],
+	"releaseDate": "2026-10-09",
+	"trackIds": ["apple-track-6817307148"],
+	"complete": false
+}

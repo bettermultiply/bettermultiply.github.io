@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-1770727491",
+	"name": "あんたなんて。 - Single",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/55/13/67551378-ed58-0f57-138d-4207072c2972/4517331090625.jpg/1000x1000bb.jpg",
+	"accent": "#7b6d8d",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1770727491",
+		"url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%93%E3%81%9F%E3%81%AA%E3%82%93%E3%81%A6/1770727491",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1513481760"],
+	"releaseDate": "2024-10-13",
+	"trackIds": ["apple-track-1770727505"],
+	"complete": false
+}

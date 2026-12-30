@@ -1,0 +1,43 @@
+{
+	"id": "apple-track-6817307148",
+	"name": "かわいくない",
+	"description": "TV动画《乱马1/2》（2024新版）第3季片尾曲（ED）。",
+	"note": "",
+	"tags": ["乱马1/2", "第3季ED", "动画主题曲"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/f2/2877f2ed-b67d-8710-66f0-4db2fde5a0a8/26UM1IM18384.rgb.jpg/1000x1000bb.jpg",
+	"accent": "#b06a7c",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "6817307148",
+		"url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%AA%E3%81%84/6817307142?i=6817307148",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1572481482"],
+	"albumId": "apple-album-6817307142",
+	"durationMs": 217528,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%AA%E3%81%84/6817307142?i=6817307148",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/6zYZuhJGcWzeQYWuWneYFd",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=GkWbQtQf1WQ",
+			"origin": "manual"
+		},
+		"netease": {
+			"url": "https://music.163.com/song?id=3445692010",
+			"origin": "manual"
+		}
+	}
+}

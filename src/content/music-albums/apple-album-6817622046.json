@@ -1,0 +1,23 @@
+{
+	"id": "apple-album-6817622046",
+	"name": "素直未満 - Single",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/d6/e7/d6d6e7a2-9370-89da-b636-ee2e4611812b/26UM1IM12120.rgb.jpg/1000x1000bb.jpg",
+	"accent": "#59738c",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "6817622046",
+		"url": "https://music.apple.com/jp/album/%E7%B4%A0%E7%9B%B4%E6%9C%AA%E6%BA%80/6817622046",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1723012051"],
+	"releaseDate": "2026-10-05",
+	"trackIds": ["apple-track-6817622415"],
+	"complete": false
+}

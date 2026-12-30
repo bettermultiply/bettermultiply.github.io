@@ -1,0 +1,35 @@
+{
+	"id": "apple-artist-1513481760",
+	"name": "りりあ。",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#7b6d8d",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1513481760",
+		"url": "https://music.apple.com/jp/artist/%E3%82%8A%E3%82%8A%E3%81%82/1513481760",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["Riria."],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "1513481760",
+			"url": "https://music.apple.com/jp/artist/%E3%82%8A%E3%82%8A%E3%81%82/1513481760",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "りりあ。"
+		},
+		{
+			"platform": "netease",
+			"id": "37457784",
+			"url": "https://music.163.com/artist?id=37457784",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "りりあ。"
+		}
+	]
+}

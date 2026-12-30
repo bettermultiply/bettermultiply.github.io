@@ -1,0 +1,42 @@
+{
+	"id": "apple-artist-1572481482",
+	"name": "『ユイカ』",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#b06a7c",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1572481482",
+		"url": "https://music.apple.com/jp/artist/%E3%83%A6%E3%82%A4%E3%82%AB/1572481482",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["Yuika"],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "1572481482",
+			"url": "https://music.apple.com/jp/artist/%E3%83%A6%E3%82%A4%E3%82%AB/1572481482",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "『ユイカ』"
+		},
+		{
+			"platform": "spotify",
+			"id": "2EqaSEa0WkE59Aca9iXSYj",
+			"url": "https://open.spotify.com/artist/2EqaSEa0WkE59Aca9iXSYj",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "Yuika"
+		},
+		{
+			"platform": "netease",
+			"id": "48668915",
+			"url": "https://music.163.com/artist?id=48668915",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "『ユイカ』"
+		}
+	]
+}

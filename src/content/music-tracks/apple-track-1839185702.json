@@ -1,0 +1,43 @@
+{
+	"id": "apple-track-1839185702",
+	"name": "パンダガール",
+	"description": "TV动画《乱马1/2》（2024新版）第2季片尾曲（ED）。",
+	"note": "",
+	"tags": ["乱马1/2", "第2季ED", "动画主题曲"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/ef/cd/d3efcd83-6bd8-130b-19bf-03f03d5c4a5a/5021732981332.jpg/1000x1000bb.jpg",
+	"accent": "#5f7464",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1839185702",
+		"url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%B3%E3%83%80%E3%82%AC%E3%83%BC%E3%83%AB/1839185422?i=1839185702",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1531898758"],
+	"albumId": "apple-album-1839185422",
+	"durationMs": 220489,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%B3%E3%83%80%E3%82%AC%E3%83%BC%E3%83%AB/1839185422?i=1839185702",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/6762PO2mmGDxT5llosCDPI",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=dv_0oGPHo1A",
+			"origin": "manual"
+		},
+		"netease": {
+			"url": "https://music.163.com/song?id=2752687523",
+			"origin": "manual"
+		}
+	}
+}

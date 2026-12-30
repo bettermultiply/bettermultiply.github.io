@@ -1,0 +1,42 @@
+{
+	"id": "apple-artist-1531898758",
+	"name": "にしな",
+	"description": "",
+	"note": "",
+	"tags": [],
+	"accent": "#5f7464",
+	"collected": false,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1531898758",
+		"url": "https://music.apple.com/jp/artist/%E3%81%AB%E3%81%97%E3%81%AA/1531898758",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"aliases": ["Nishina"],
+	"accounts": [
+		{
+			"platform": "apple",
+			"id": "1531898758",
+			"url": "https://music.apple.com/jp/artist/%E3%81%AB%E3%81%97%E3%81%AA/1531898758",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "にしな"
+		},
+		{
+			"platform": "spotify",
+			"id": "2aoUBwmHWln0JSEZbi9E70",
+			"url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "Nishina"
+		},
+		{
+			"platform": "netease",
+			"id": "35508176",
+			"url": "https://music.163.com/artist?id=35508176",
+			"importedAt": "2026-12-30T18:56:00.000Z",
+			"name": "にしな"
+		}
+	]
+}

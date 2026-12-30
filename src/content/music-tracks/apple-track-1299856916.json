@@ -1,0 +1,43 @@
+{
+	"id": "apple-track-1299856916",
+	"name": "This Is Me",
+	"description": "电影《马戏之王》（The Greatest Showman）原声主题曲。",
+	"note": "",
+	"tags": ["马戏之王", "电影原声", "OST"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/63/54/a6635418-7d49-b237-d1c9-ba85fa57dbc6/075679886613.jpg/1000x1000bb.jpg",
+	"accent": "#9b3c46",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1299856916",
+		"url": "https://music.apple.com/us/album/this-is-me/1299856714?i=1299856916",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-268060762"],
+	"albumId": "apple-album-1299856714",
+	"durationMs": 234707,
+	"disc": 1,
+	"number": 7,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/us/album/this-is-me/1299856714?i=1299856916",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/45aBsnKRWUzhwbcqOJLwfe",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=wEJd2RyGm8Q",
+			"origin": "manual"
+		},
+		"netease": {
+			"url": "https://music.163.com/song?id=515535829",
+			"origin": "manual"
+		}
+	}
+}

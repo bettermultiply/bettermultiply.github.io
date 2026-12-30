@@ -1,0 +1,43 @@
+{
+	"id": "apple-track-1889735428",
+	"name": "許婚っきゅん",
+	"description": "TV动画《乱马1/2》（2024新版）第1季片头曲（OP）。",
+	"note": "",
+	"tags": ["乱马1/2", "第1季OP", "动画主题曲"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/df/67/6fdf6783-678f-9396-a577-5ab4a91f8c7f/TFDS-01101WW.jpg/1000x1000bb.jpg",
+	"accent": "#c84b61",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1889735428",
+		"url": "https://music.apple.com/jp/album/%E8%A8%B1%E5%A9%9A%E3%81%A3%E3%81%8D%E3%82%85%E3%82%93/1889735427?i=1889735428",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1529999013"],
+	"albumId": "apple-album-1889735427",
+	"durationMs": 180233,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/jp/album/%E8%A8%B1%E5%A9%9A%E3%81%A3%E3%81%8D%E3%82%85%E3%82%93/1889735427?i=1889735428",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/5gpzm4uO2pX8FBGbpF5BmB",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=kcdSjvUBrDA",
+			"origin": "manual"
+		},
+		"netease": {
+			"url": "https://music.163.com/song?id=2630967199",
+			"origin": "manual"
+		}
+	}
+}

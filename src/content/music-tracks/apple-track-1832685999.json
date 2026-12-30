@@ -1,0 +1,43 @@
+{
+	"id": "apple-track-1832685999",
+	"name": "ウォーアイニー",
+	"description": "TV动画《乱马1/2》（2024新版）第2季片头曲（OP）。",
+	"note": "",
+	"tags": ["乱马1/2", "第2季OP", "动画主题曲"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/9b/13/419b1301-57e6-71c2-aca3-0c115f237bf0/5021732953681.jpg/1000x1000bb.jpg",
+	"accent": "#c05640",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1832685999",
+		"url": "https://music.apple.com/jp/album/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%8B%E3%83%BC/1832685997?i=1832685999",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-658145772"],
+	"albumId": "apple-album-1832685997",
+	"durationMs": 233194,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/jp/album/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%8B%E3%83%BC/1832685997?i=1832685999",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/1htuHuuIzDOcYgwlytlZTG",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=RwRDJkriXU4",
+			"origin": "manual"
+		},
+		"netease": {
+			"url": "https://music.163.com/song?id=2748443142",
+			"origin": "manual"
+		}
+	}
+}

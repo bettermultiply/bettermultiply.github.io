@@ -1,0 +1,39 @@
+{
+	"id": "apple-track-1770727505",
+	"name": "あんたなんて。",
+	"description": "TV动画《乱马1/2》（2024新版）第1季片尾曲（ED）。",
+	"note": "",
+	"tags": ["乱马1/2", "第1季ED", "动画主题曲"],
+	"cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/55/13/67551378-ed58-0f57-138d-4207072c2972/4517331090625.jpg/1000x1000bb.jpg",
+	"accent": "#7b6d8d",
+	"collected": true,
+	"featured": false,
+	"addedAt": "2026-12-30T18:56:00.000Z",
+	"updatedAt": "2026-12-30T18:56:00.000Z",
+	"source": {
+		"platform": "apple",
+		"id": "1770727505",
+		"url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%93%E3%81%9F%E3%81%AA%E3%82%93%E3%81%A6/1770727491?i=1770727505",
+		"importedAt": "2026-12-30T18:56:00.000Z"
+	},
+	"artistIds": ["apple-artist-1513481760"],
+	"albumId": "apple-album-1770727491",
+	"durationMs": 241631,
+	"disc": 1,
+	"number": 1,
+	"metadataStatus": "complete",
+	"links": {
+		"apple": {
+			"url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%93%E3%81%9F%E3%81%AA%E3%82%93%E3%81%A6/1770727491?i=1770727505",
+			"origin": "source"
+		},
+		"spotify": {
+			"url": "https://open.spotify.com/track/51rMlcKYFXxO59shnOGkry",
+			"origin": "manual"
+		},
+		"youtube": {
+			"url": "https://www.youtube.com/watch?v=Ppqrne0r18I",
+			"origin": "manual"
+		}
+	}
+}
