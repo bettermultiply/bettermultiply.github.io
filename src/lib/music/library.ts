@@ -14,10 +14,17 @@ export interface MusicCard {
 	href: string;
 	subtitle: string;
 }
-export type MusicCardSize = 'standard' | 'wide' | 'tall' | 'feature';
+export type MusicCardSize =
+	| 'standard'
+	| 'landscape'
+	| 'wide'
+	| 'tall'
+	| 'feature';
+export type MusicWallSpan = 2 | 3 | 4 | 5 | 6;
 export interface MusicWallCard extends MusicCard {
 	size: MusicCardSize;
-	span: 1 | 2;
+	span: MusicWallSpan;
+	mediaType: 'song' | 'video';
 	searchTerms: string[];
 	sortUpdatedAt: number;
 	cover?: string;
@@ -113,20 +120,46 @@ const looseHash = (value: string) => {
 	return hash >>> 0;
 };
 
-const wallSize = (
+const entityMediaType = (entity: MusicEntity): 'song' | 'video' =>
+	'mediaType' in entity && entity.mediaType === 'video' ? 'video' : 'song';
+
+const initialWallBlueprint = (
 	kind: MusicKind,
 	index: number,
 	entity: MusicEntity,
-): MusicCardSize => {
-	if (kind === 'artist') return 'tall';
-	if (kind === 'playlist') return index % 2 === 0 ? 'wide' : 'standard';
-	if (kind === 'album') {
-		if (index % 7 === 4) return 'feature';
-		if (index % 4 === 0) return 'wide';
-		return 'standard';
+): { size: MusicCardSize; span: MusicWallSpan } => {
+	const hash = looseHash(`${kind}:${entity.id}:${index}`);
+	const isVideo = entityMediaType(entity) === 'video';
+	const roll = hash % 20;
+	const span: MusicWallSpan =
+		roll === 0 ? 6 : roll <= 3 ? 5 : roll <= 8 ? 4 : roll <= 14 ? 3 : 2;
+
+	if (isVideo) {
+		return {
+			span,
+			size: span >= 4 ? 'wide' : (hash >>> 4) % 2 === 0 ? 'landscape' : 'wide',
+		};
 	}
-	if ('mediaType' in entity && entity.mediaType === 'video') return 'wide';
-	return index % 5 === 3 ? 'tall' : 'standard';
+	if (span >= 5) {
+		const heroSizes: MusicCardSize[] =
+			span === 6 ? ['landscape', 'wide'] : ['standard', 'feature', 'landscape'];
+		return { span, size: heroSizes[(hash >>> 5) % heroSizes.length] };
+	}
+	if (kind === 'artist') {
+		const artistSizes: MusicCardSize[] = ['tall', 'feature', 'standard'];
+		return { span, size: artistSizes[(hash >>> 6) % artistSizes.length] };
+	}
+	if (kind === 'playlist') {
+		const playlistSizes: MusicCardSize[] = ['wide', 'landscape', 'standard'];
+		return { span, size: playlistSizes[(hash >>> 6) % playlistSizes.length] };
+	}
+	const generalSizes: MusicCardSize[] = [
+		'standard',
+		'feature',
+		'landscape',
+		'tall',
+	];
+	return { span, size: generalSizes[(hash >>> 7) % generalSizes.length] };
 };
 
 /**
@@ -152,18 +185,15 @@ export function wallMusicCards(library: MusicLibrary): MusicWallCard[] {
 		cover?: string,
 	) => {
 		const index = indexes[kind]++;
-		const size = wallSize(kind, index, entity);
+		const { size, span } = initialWallBlueprint(kind, index, entity);
 		cards.push({
 			kind,
 			entity,
 			href: musicHref(kind, entity.id),
 			subtitle,
 			size,
-			span:
-				size === 'wide' &&
-				(looseHash(`${kind}:${entity.id}`) >>> 16) % 2 === 0
-					? 2
-					: 1,
+			span,
+			mediaType: entityMediaType(entity),
 			searchTerms: [entity.name, subtitle, ...entity.tags, ...searchTerms],
 			sortUpdatedAt,
 			cover: cover ?? entity.cover,
@@ -193,9 +223,7 @@ export function wallMusicCards(library: MusicLibrary): MusicWallCard[] {
 	}
 
 	const completeAlbumIds = new Set(
-		library.albums
-			.filter((album) => album.complete)
-			.map((album) => album.id),
+		library.albums.filter((album) => album.complete).map((album) => album.id),
 	);
 
 	for (const album of library.albums) {
@@ -287,9 +315,7 @@ export function sortedMusicCards(library: MusicLibrary): MusicGalleryCard[] {
 		),
 	);
 	const completeAlbumIds = new Set(
-		library.albums
-			.filter((album) => album.complete)
-			.map((album) => album.id),
+		library.albums.filter((album) => album.complete).map((album) => album.id),
 	);
 	const belongsToCollection = (card: MusicCard) =>
 		card.kind === 'album'
@@ -300,7 +326,8 @@ export function sortedMusicCards(library: MusicLibrary): MusicGalleryCard[] {
 		cards.set(`${card.kind}:${card.entity.id}`, {
 			...card,
 			size: 'standard',
-			span: 1,
+			span: 3,
+			mediaType: entityMediaType(card.entity),
 			searchTerms: [card.entity.name, card.subtitle, ...card.entity.tags],
 			sortUpdatedAt: Date.parse(card.entity.updatedAt),
 			cover: card.entity.cover,
@@ -324,6 +351,7 @@ export function sortedMusicCards(library: MusicLibrary): MusicGalleryCard[] {
 		existing.inWall = true;
 		existing.size = card.size;
 		existing.span = card.span;
+		existing.mediaType = card.mediaType;
 		existing.subtitle = card.subtitle;
 		existing.searchTerms = card.searchTerms;
 		existing.sortUpdatedAt = card.sortUpdatedAt;

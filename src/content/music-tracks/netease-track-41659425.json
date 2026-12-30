@@ -7,7 +7,7 @@
 	"cover": "https://p1.music.126.net/XaPWziYdYe9BDZlCfAk1vg==/16602625579900992.jpg",
 	"accent": "#747b68",
 	"collected": true,
-	"featured": false,
+	"featured": true,
 	"addedAt": "2026-10-23T14:10:44.674Z",
 	"updatedAt": "2026-10-23T14:10:44.674Z",
 	"source": {
@@ -16,9 +16,7 @@
 		"url": "https://music.163.com/song?id=41659425",
 		"importedAt": "2026-10-23T14:10:44.674Z"
 	},
-	"artistIds": [
-		"netease-artist-1211055"
-	],
+	"artistIds": ["netease-artist-1211055"],
 	"albumId": "netease-album-3455386",
 	"durationMs": 182778,
 	"disc": 1,
